@@ -1,14 +1,14 @@
 
 # Team Members: #
 
-  * [Şeyma Ertem](Şeyma)
-  * [Ozan Kepenek](Ozan)
-  * [Barış Uçaktürk](Barış)
-  * [Orbay Altuntoprak](Orbay)
-  * [Sait Talha Nişancı](Sait Talha)
   * [Ahmet Enes Semerci](Ahmet Enes)
   * [Alperen Yakut](Alperen)
+  * [Barış Uçaktürk](Barış)
   * [Kasım Bozdağ](Kasım)  
+  * [Orbay Altuntoprak](Orbay)
+  * [Ozan Kepenek](Ozan)
+  * [Sait Talha Nişancı](Sait Talha)
+  * [Şeyma Ertem](Şeyma)
 
 
 # Meetings: #
