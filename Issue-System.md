@@ -7,6 +7,7 @@ For public repositories any github user can create an issue. The issues have cer
 **Labels:**
 
 **Milestones**
+
 Milestones are groups of issues related to a certain project or task. A Milestone’s progress can change by assigning or closing issues. 
 
 **Assignee:**
