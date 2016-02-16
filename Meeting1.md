@@ -14,5 +14,5 @@
 
 ## Results: ##
 
-  * Inspect GitHub Issue System and Document - 
-  * Study Git Versioning System and Document -
+  * Inspect GitHub Issue System and Document - Orbay, Kasım, Şeyma, Ozan
+  * Study Git Versioning System and Document - Sait Talha, Ahmet Enes, Barış, Alperen
