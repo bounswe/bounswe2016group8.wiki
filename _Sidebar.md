@@ -10,6 +10,9 @@
   * [Sait Talha Nişancı](Sait Talha)
   * [Şeyma Ertem](Şeyma)
 
+# GitHub Tutorials: #
+  * Issue System
+  * Versioning System
 
 # Meetings: #
   * [Meeting1 on 15.02.2016](Meeting1)
