@@ -1,2 +1,7 @@
 *Hello there* 
     My name is Talha. I am majoring in computer science and I am a sophomore. Some of the things that I am interested in are game development, data structures and algorithm, artificial intelligence. I also play frisbee and I haven't seen any frisbee games so far, so if anyone is up for designing such a game just leave me a message . For data structures and algorithm I use "codeforces":http://codeforces.com/ which has a lot of different questions and you can find very easy questions as well as very hard ones. Besides you can see other people's code there as well.
+
+
+
+*Contact*
+"s.talhanisanci@gmail.com":s.talhanisanci@gmail.com
