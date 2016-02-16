@@ -13,8 +13,8 @@ Welcome to the bounswe2016group8 wiki!
   * [Şeyma Ertem](Şeyma)
 
 # GitHub Tutorials: #
-  * Issue System
-  * Versioning System
+  * [Issue System](Issue System)
+  * [Versioning System](Versioning System)
 
 # Meetings: #
   * [Meeting1 on 15.02.2016](Meeting1)
