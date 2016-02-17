@@ -5,7 +5,7 @@
   * [Alperen Yakut](Alperen)
   * [Barış Uçaktürk](Barış)
   * [Kasım Bozdağ](Kasım)  
-  * [Orbay Altuntoprak](Orbay)
+  * [Orbay Altuntoprak](Orbay Altuntoprak)
   * [Ozan Kepenek](Ozan)
   * [Sait Talha Nişancı](Sait Talha)
   * [Şeyma Ertem](Şeyma)
