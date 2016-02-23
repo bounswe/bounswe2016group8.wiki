@@ -12,6 +12,7 @@
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
+  * [Software Development Life Cycle](Software Development Life Cycle)
   * [Video Documentation](Video Documentation)
 
 # GitHub Tutorials: #
