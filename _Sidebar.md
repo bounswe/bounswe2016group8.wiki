@@ -10,6 +10,9 @@
   * [Sait Talha Nişancı](Sait Talha)
   * [Şeyma Ertem](Şeyma)
 
+# Documentation: #
+  * [Teamwork and Communication](Teamwork and Communication])
+
 # GitHub Tutorials: #
   * [Issue System](Issue System)
   * [Versioning System](Versioning System)
