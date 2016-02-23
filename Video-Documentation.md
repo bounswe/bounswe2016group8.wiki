@@ -1,4 +1,4 @@
-Patrick Lencioni: Five Dysfunctions Of a Team
+#Patrick Lencioni: Five Dysfunctions Of a Team
 
 Speaker who is writer of a book that named "Five Dysfunctions of a Team" talks about leadership and why leadership is 
 so important. He mentioned how people should build their team. Then, according to the book, the first dysfunction is 
