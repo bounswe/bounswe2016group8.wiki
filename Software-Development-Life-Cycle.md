@@ -20,7 +20,9 @@ Steps of SDLC:
 
 Classic lifecycle model
 
+
 <img src='http://morse.inf.unideb.hu/valseg/gybitt/07/images/introduction/waterfall.png' width='550' />
+
 
 **Advantages:**
   * Easy to understand
@@ -36,7 +38,9 @@ Classic lifecycle model
 Experimental way of modeling
 Loop approach
 
+
 <img src='http://leansoftwareengineering.com/wp-content/uploads/2008/05/spiral_model_boehm_1988.png' width='550' />
+
 
 **Advantages:**
   * Realism
@@ -51,7 +55,9 @@ Loop approach
 
 Customer oriented development
 
+
 <img src='https://lh3.googleusercontent.com/oNELp6BFY8XN1auCJtS625OcTZT5pxrXb7oO4QBEGaJo9DL5cRPBugDV44-BZm8zQXF89dR8GKlTv2UVJa53ed-hBjCe3TKcPewX1o4nvLoLrQ0kCR4' width='550' />
+
 
 **Advantages:**
   * Reduces risk of incorrect user requirements
@@ -60,6 +66,25 @@ Customer oriented development
 **Disadvantages:**
   * Unstable implemented prototype 
   * Requires extensive customer collaboration
+
+# Iterative
+
+Starts simple and evolves at each step
+
+
+<img src='http://www.voltreach.com/uploadedimages/iterative-model.jpg' width='550' />
+
+
+**Advantages:**
+  * Parallel development can be planned
+  * Cost is low when changing requirements 
+  * Easy to manage risks
+
+**Disadvantages:**
+  * Not suitable for requirements changes
+  * Not suitable for smaller projects
+  * Management complexity
+
 
 # References & Further Readings
 
