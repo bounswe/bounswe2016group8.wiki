@@ -14,7 +14,7 @@ Attended to Erasmus program at KTH Royal Institute of Technology in Stockholm.
 
 **Interests:**
 
-  * Cycling, Travelling, Photographs
+  * Cycling, Travelling, Taking Photos
   * Learning new things whether about Computer Science or other things
 
 **Contact:**
