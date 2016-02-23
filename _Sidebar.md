@@ -12,6 +12,7 @@
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
+  * [Video Documentation](Video Documentation)
 
 # GitHub Tutorials: #
   * [Issue System](Issue System)
