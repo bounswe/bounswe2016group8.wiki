@@ -20,7 +20,7 @@ Steps of SDLC:
 
 Classic lifecycle model
 
-<img src='http://morse.inf.unideb.hu/valseg/gybitt/07/images/introduction/waterfall.png' width='300' />
+<img src='http://morse.inf.unideb.hu/valseg/gybitt/07/images/introduction/waterfall.png' width='600' />
 
 **Advantages:**
   * Easy to understand
