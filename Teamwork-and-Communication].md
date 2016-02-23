@@ -16,8 +16,28 @@ Effective communication is imperative in any team-oriented project. A key factor
 
 For effective communication, software engineers should be able to:
 
-1. *Design communication*
-2. *Provides a more variety of ideas*
-3. *People learn better when working with others*
-4. *Increases the communication skills and responsiveness*
-5. *The motivation is higher*
+**1.** Design communication
+  * Appropriate commutation for different purposes and context
+  * Prioritize communication tasks for time management
+
+**2.** Explain clearly
+  * Provide higher level of summary
+  * Explain code, methods
+
+**3.** Discuss productively
+  * Deal with conflict
+  * Give criticism constructively and respectfully
+
+**4.** Receive Communication
+  * Listen actively, ask clarifying questions
+
+**5.** Communicate Professionally
+  * Give opinions with a balance of confidence and humility
+  * Avoid complaining, propose solutions, fixing the problems  or remain silent
+  * Be nice of others 
+  * Manage non-verbal communication to avoid sending inappropriate messages
+
+**6.** Use common forms and tools
+  * Use digital tools that are beneficial for communication and teamwork
+  * Use email appropriately
+
