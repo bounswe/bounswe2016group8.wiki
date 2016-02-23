@@ -51,7 +51,7 @@ Loop approach
 
 Customer oriented development
 
-<img src='http://morse.inf.unideb.hu/valseg/gybitt/07/images/introduction/waterfall.png' width='550' />
+<img src='https://lh3.googleusercontent.com/oNELp6BFY8XN1auCJtS625OcTZT5pxrXb7oO4QBEGaJo9DL5cRPBugDV44-BZm8zQXF89dR8GKlTv2UVJa53ed-hBjCe3TKcPewX1o4nvLoLrQ0kCR4' width='550' />
 
 **Advantages:**
   * Reduces risk of incorrect user requirements
