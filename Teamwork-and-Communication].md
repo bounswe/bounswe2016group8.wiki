@@ -1,4 +1,4 @@
-**Teamwork**
+# Teamwork
 
 Reasons to Have Teams:
 
@@ -9,8 +9,7 @@ Reasons to Have Teams:
   * The motivation is higher
 
 
-
-**Communication**
+# Communication
 
 Effective communication is imperative in any team-oriented project. A key factor for an effective communication is the two-way interaction. It’s not sufficient enough for an idea to transmit; it must also be received and understood. 
 
