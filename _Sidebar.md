@@ -13,7 +13,7 @@
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
   * [Software Development Life Cycle](Software Development Life Cycle)
-  * [Video Documentation](Video Documentation)
+  * [Five Dysfunctions of a Team](Five Dysfunctions of a Team)
 
 # GitHub Tutorials: #
   * [Issue System](Issue System)
