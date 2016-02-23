@@ -21,3 +21,4 @@
 
 # Meetings: #
   * [Meeting1 on 15.02.2016](Meeting1)
+  * [Meeting2 on 22.02.2016](Meeting2)
