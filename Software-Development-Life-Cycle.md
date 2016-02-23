@@ -1,0 +1,37 @@
+# Software Development Life Cycle
+
+The software development life cycle (SDLC) defines tasks performed at each step in the software development process. The life cycle defines a methodology for improving the quality of software and the overall development process. 
+
+Steps of SDLC:
+
+**1.** Planning: 
+  * Defining problems, requirements and solutions
+
+**2.** Implementation
+
+**3.** Testing 
+
+**4.** Documentation 
+
+**5.** Deployment and Maintenance
+
+# Waterfall Model
+
+Classic lifecycle model
+
+**Advantages:**
+  * Easy to understand
+  * Works well on mature products
+
+**Disadvantages:**
+  * Doesn’t match reality well
+  * Doesn’t provide accurate requirements
+  * Difficult to integrate risk management
+
+# References & Further Readings
+
+* http://www.iosrjen.org/Papers/vol2_issue7%20(part-2)/D0272124.pdf
+
+* http://www.nada.kth.se/~karlm/prutt05/lectures/prutt05_lec6.pdf
+
+* https://airbrake.io/blog/insight/what-is-system-development-life-cycle
