@@ -1,14 +1,14 @@
 Reasons to Have Teams:
 
-# Increases efficiency
+  * Increases efficiency
 
-# Provides a more variety of ideas
+  * Provides a more variety of ideas
 
-# People learn better when working with others
+  * People learn better when working with others
 
-# Increases the communication skills and responsiveness
+  * Increases the communication skills and responsiveness
 
-# The motivation is higher
+  * The motivation is higher
 
 
 
