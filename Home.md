@@ -14,6 +14,7 @@
   * [Teamwork and Communication](Teamwork and Communication)
   * [Software Development Life Cycle](Software Development Life Cycle)
   * [Five Dysfunctions of a Team](Five Dysfunctions of a Team)
+  * [Scrum in 10 Minutes](Video Documentation 2)
 
 # GitHub Tutorials: #
   * [Issue System](Issue System)
