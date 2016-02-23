@@ -1,8 +1,11 @@
 # Şeyma Ertem #
 
-<img src='http://i.imgur.com/2ZIWvee.jpg' width='300' height='361' />
+<img src='http://i.imgur.com/2ZIWvee.jpg' width='200' />
 
-I am an undergraduate student in Computer Engineering at Boğaziçi University. 
+Senior student in Computer Engineering at Boğaziçi University.
+Attended to Erasmus program at KTH Royal Institute of Technology in Stockholm.
+
+
 
 **Contact:**
 
