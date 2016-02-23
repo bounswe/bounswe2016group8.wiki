@@ -40,7 +40,9 @@ For effective communication, software engineers should be able to:
   * Use digital tools that are beneficial for communication and teamwork
   * Use email appropriately
 
-# References
+# References & Further Readings
 Teamwork: http://arxiv.org/pdf/1408.6130.pdf
+
 Communication: http://fie-conference.org/fie2009/papers/1290.pdf
+
                http://crpit.com/confpapers/CRPITV42Hogan1.pdf
