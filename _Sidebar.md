@@ -11,7 +11,7 @@
   * [Şeyma Ertem](Şeyma)
 
 # Documentation: #
-  * [Teamwork and Communication](Teamwork and Communication])
+  * [Teamwork and Communication](Teamwork and Communication)
 
 # GitHub Tutorials: #
   * [Issue System](Issue System)
