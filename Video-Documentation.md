@@ -1,4 +1,5 @@
 Patrick Lencioni: Five Dysfunctions Of a Team
+
 Speaker who is writer of a book that named "Five Dysfunctions of a Team" talks about leadership and why leadership is 
 so important. He mentioned how people should build their team. Then, according to the book, the first dysfunction is 
 an absence of trust. He says that leaders have to generate trust in their teams by helping people get comfortable and
