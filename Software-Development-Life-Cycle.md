@@ -15,6 +15,7 @@ Steps of SDLC:
 
 **5.** Deployment and Maintenance
 
+
 # Waterfall Model
 
 Classic lifecycle model
@@ -27,6 +28,32 @@ Classic lifecycle model
   * Doesn’t match reality well
   * Doesn’t provide accurate requirements
   * Difficult to integrate risk management
+
+# Spiral Model
+
+Experimental way of modeling
+Loop approach
+
+**Advantages:**
+  * Realism
+  * Flexible
+  * Good project visualization
+
+**Disadvantages:**
+  * Complicated model
+  * Not widely used
+
+# Rapid Prototyping Model
+
+Customer oriented development
+
+**Advantages:**
+  * Reduces risk of incorrect user requirements
+  * Good where requirements are changing
+
+**Disadvantages:**
+  * Unstable implemented prototype 
+  * Requires extensive customer collaboration
 
 # References & Further Readings
 
