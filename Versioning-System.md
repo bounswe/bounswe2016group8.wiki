@@ -40,9 +40,9 @@ Note that untracked files are the ones that git does not take care of(e.g. send 
 
 Real quick tip: If there are lots and lots of files that you need to add and you are too lazy to type all of their names, you can use
 
-`git add .
-`
-which will recursively add everything that's in the parent directory.
+`git add .`
+
+Which will recursively add everything that's in the parent directory.
 
 **Removing Files**
 
@@ -54,3 +54,20 @@ If you want to keep the file on your local system you'll need
 If you also want to remove the file from your local system you'll need
 
 `git rm <path to file from parent directory>`
+
+**Committing Changes**
+Once you have staged your files, you can commit them into Git. Imagine a commit as a snapshot in time where you can return back to access your repository at that stage. You associate a commit message with every commit, which you can provide with the -m prefix.
+
+`git commit -m 'Some useful message about this commit' `
+
+In general, it's a good idea to provide useful commit messages because later on it helps you identify what you changed in that commit. You should avoid anything too vague like 'Fixed some bugs...'
+
+**Putting Your Code in the Cloud**
+
+Once you have learned how to manage your code on your system, the next step is to put it in the cloud.  You can simply do so by:
+
+`git push`
+
+**Conclusion**
+
+Git has tons of features and we have only covered the basics here. 
