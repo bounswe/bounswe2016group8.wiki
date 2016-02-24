@@ -15,5 +15,14 @@ Git is fast & small & secure.
 
 You can visit [Git's official website](https://git-scm.com/downloads) to install git. But in this case, we will be using Ubuntu 14.04 for demonstration purposes where we'll install Git using apt-get.
 
-`sudo apt-get install git` will download & install git for us.
+`sudo apt-get install git`
+will download & install git for us.
 
+**Initial Configuration**
+
+Initially, we need a directory(in our computer) to work with. We can create one using
+`mkdir /path/to/directory/`
+then get in there
+`cd /path/to/directory/`
+then to install whatever is in this repository you need:
+`git clone `
