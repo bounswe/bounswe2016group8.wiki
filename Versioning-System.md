@@ -1,4 +1,4 @@
-_The git version control system_ is a system that allows users to track their projects history and makes the systematization of project versions ,and of changes and comments that made on it, to ease the tracking and comparison process within the whole developing time.
+* _The git version control system_ is a system that allows users to track their projects history and makes the systematization of project versions ,and of changes and comments that made on it, to ease the tracking and comparison process within the whole developing time.
 
 This page will briefly explain how to get started with git.
 
@@ -6,13 +6,10 @@ This page will briefly explain how to get started with git.
 
 Listed below are some of the functions we like:
 
-Git allows developers to work simultaneously.
-
-Git does not allow overwriting each other’s changes.
-
-Git maintains a history of every version.
-
-Git is fast & small & secure.
+* Git allows developers to work simultaneously.
+* Git does not allow overwriting each other’s changes.
+* Git maintains a history of every version.
+* Git is fast & small & secure.
 
 **Installing Git**
 
