@@ -1,6 +1,5 @@
 # Teamwork
-
-Reasons to Have Teams:
+ As we all know when we are doing a project, especially if it is a big project it is inevitable to work with a group to accomplish, we have to have a team to succeed. We can list some of the many reasons to have a team as follows : 
 
   * Increases efficiency
   * Provides a more variety of ideas
