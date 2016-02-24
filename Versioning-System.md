@@ -28,7 +28,7 @@ then get in there
 
 `cd /path/to/directory/`
 
-This directory is called _parent directory_.Now you can download whatever is in this repository to your parent directory with:
+This directory is called _parent directory_. Now you can download whatever is in this repository to your parent directory with:
 
 `git clone https://github.com/bounswe/bounswe2016group8.git`
 
