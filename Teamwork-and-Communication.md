@@ -7,6 +7,10 @@ Reasons to Have Teams:
   * People learn better when working with others
   * Increases the communication skills and responsiveness
   * The motivation is higher
+  * Apply a mix of skills that go beyond the scope of any one individual
+  * Give people a sense of belonging
+
+
 
 
 # Communication
