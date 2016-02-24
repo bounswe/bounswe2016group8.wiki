@@ -33,7 +33,7 @@ Simply type
 
 `git status`
 
-to see what's up in the repository. Edited files will be green and the untracked files will be in color red.
+to see what's up in the repository. Edited files will be in color green and the untracked files will be in red.
 Note that untracked files are the ones that git does not take care of(e.g. send to repository). If you want them to be included in your project you need to tell git to do so.
 
 `git add <path to file from parent directory>` 
