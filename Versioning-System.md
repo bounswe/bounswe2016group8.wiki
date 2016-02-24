@@ -20,28 +20,37 @@ will download & install git for us.
 
 **Initial Configuration**
 
-Initially, we need a directory(in our computer) to work with. We can create one using
+Initially, you need a directory(in our computer) to work with. You can create one using
 `mkdir /path/to/directory/`
 then get in there
 `cd /path/to/directory/`
-This directory is called _parent directory_.Now we can download whatever is in this repository to our parent directory with:
+This directory is called _parent directory_.Now you can download whatever is in this repository to your parent directory with:
 `git clone https://github.com/bounswe/bounswe2016group8.git`
 
 **Checking the Status of Our Repository**
 
 Simply type
+
 `git status`
+
 to see what's up in the repository. Edited files will be green and the untracked files will be in color red.
 Note that untracked files are the ones that git does not take care of(e.g. send to repository). If you want them to be included in your project you need to tell git to do so.
+
 `git add <path to file from parent directory>` 
+
 Real quick tip: If there are lots and lots of files that you need to add and you are too lazy to type all of their names, you can use
-`git add .`
+
+`git add .
+`
 which will recursively add everything that's in the parent directory.
 
 **Removing Files**
 
 Have you added files to Git that you do not want it to track and now you want Git to stop tracking them? Fear not my friend. There are two ways of telling git to stop tracking a file.
 If you want to keep the file on your local system you'll need 
+
 `git rm --cached <path to file from parent directory>`
+
 If you also want to remove the file from your local system you'll need
+
 `git rm <path to file from parent directory>`
