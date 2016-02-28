@@ -1,4 +1,4 @@
-* _The git version control system_ is a system that allows users to track their projects history and makes the systematization of project versions ,and of changes and comments that made on it, to ease the tracking and comparison process within the whole developing time.
+_The git version control system_ is a system that allows users to track their projects history and makes the systematization of project versions ,and of changes and comments that made on it, to ease the tracking and comparison process within the whole developing time.
 
 This page will briefly explain how to get started with git.
 
@@ -11,7 +11,7 @@ Listed below are some of the functions we like:
 * Git maintains a history of every version.
 * Git is fast & small & secure.
 
-**Installing Git**
+-**Installing Git**
 
 You can visit [Git's official website](https://git-scm.com/downloads) to install git. But in this case, we will be using Ubuntu 14.04 for demonstration purposes where we'll install Git using apt-get.
 
@@ -20,7 +20,7 @@ will download & install git for us.
 
 **Initial Configuration**
 
-Initially, you need a directory(in our computer) to work with. You can create one using
+Initially, you need a directory(in your computer) to work with. You can create one using
 
 `mkdir /path/to/directory/`
 
@@ -32,7 +32,7 @@ This directory is called _parent directory_. Now you can download whatever is in
 
 `git clone https://github.com/bounswe/bounswe2016group8.git`
 
-**Checking the Status of Our Repository**
+**Checking the Status of Your Repository**
 
 Simply type
 
