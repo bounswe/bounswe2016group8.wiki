@@ -17,6 +17,9 @@
   * [Scrum in 10 Minutes](Video Documentation 2)
   * [User Stories](User Stories)
 
+# Project Materials: #
+  * [Themes & Features](Themes & Features)
+
 # GitHub Tutorials: #
   * [Issue System](Issue System)
   * [Versioning System](Versioning System)
