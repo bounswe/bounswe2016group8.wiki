@@ -1,7 +1,7 @@
 
 # Team Members: #
 
-  * [Ahmet Enes Semerci](Ahmet Enes)
+  * [Ahmet Enes Semerci](Ahmet Enes Semerci)
   * [Alperen Yakut](Alperen)
   * [Barış Uçaktürk](Barış)
   * [Kasım Bozdağ](Kasım)  
