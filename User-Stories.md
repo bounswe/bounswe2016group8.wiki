@@ -1,0 +1,48 @@
+**What Is A User Story?**
+
+A user story represents a small piece of business value that a team can deliver in an iteration. While traditional requirements (like use cases) try to be as detailed as possible, a user story is defined incrementally, in three stages:
+* The brief description of the need
+* The conversations that happen during backlog grooming and iteration planning to solidify the details
+* The tests that confirm the story's satisfactory completion
+
+**Why Use User Stories?**
+
+* Keep yourself expressing business value
+* Avoid introducing detail too early that would prevent design options and inappropriately lock developers into one solution
+* Avoid the appearance of false completeness and clarity
+* Get to small enough chunks that invite negotiation and movement in the backlog
+* Leave the technical functions to the architect, developers, testers, and so on
+
+**How Do I Write User Stories?**
+
+When getting started with stories, a template can help ensure that you don't inadvertently start writing technical tasks:
+
+As a "user type", I want to "function" so that "benefit" .
+
+**Examples:**
+
+* As a consumer, I want shopping cart functionality to easily purchase items online.
+* As an executive, I want to generate a report to understand which departments need to improve their productivity.
+
+**What Size Should A User Story Be?**
+
+A story should be small enough to be coded and tested within an iteration—ideally just a few days. When a story is too large, it is called an **epic**. Backlog items tend to start as epics when they are lower priority. For release planning, epics should be broken down into smaller chunks, but not so small that you have moved into detailed design.
+
+**How Detailed Should A User Story Be?**
+
+**Too broad**
+* A team member can view iteration status.
+
+**Too detailed**
+
+* A team member can view a table of stories with rank, name, size, package, owner, and status.
+* A team member can click a red button to expand the table to include detail, which lists all the tasks, with rank, name, estimate, owner, status.
+
+**Just right**
+
+* A team member can view the iteration's stories and their status with main fields.
+* A team member can view the current burndown chart on the status page, and can click it for a larger view.
+* A team member can view or hide the tasks under the stories.
+* A team member can edit a task from the iteration status page.
+
+**Source:**[https://help.rallydev.com/writing-great-user-story](https://help.rallydev.com/writing-great-user-story)
