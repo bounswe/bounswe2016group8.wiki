@@ -10,15 +10,15 @@
   * [Sait Talha Nişancı](Sait Talha)
   * [Şeyma Ertem](Şeyma)
 
+# Project Materials: #
+  * [Themes & Features](Themes & Features)
+
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
   * [Software Development Life Cycle](Software Development Life Cycle)
   * [Five Dysfunctions of a Team](Five Dysfunctions of a Team)
   * [Scrum in 10 Minutes](Video Documentation 2)
   * [User Stories](User Stories)
-
-# Project Materials: #
-  * [Themes & Features](Themes & Features)
 
 # GitHub Tutorials: #
   * [Issue System](Issue System)
