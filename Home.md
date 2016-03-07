@@ -1,5 +1,5 @@
 # Project Materials: #
-  * [Themes/Features](Themes/Features)
+  * [Themes & Features](Themes & Features)
   * 
 # Team Members: #
 
