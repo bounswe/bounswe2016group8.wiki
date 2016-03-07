@@ -45,4 +45,21 @@ A story should be small enough to be coded and tested within an iteration—idea
 * A team member can view or hide the tasks under the stories.
 * A team member can edit a task from the iteration status page.
 
-**Source:**[https://help.rallydev.com/writing-great-user-story](https://help.rallydev.com/writing-great-user-story)
+**Source:** : [https://help.rallydev.com/writing-great-user-story](https://help.rallydev.com/writing-great-user-story)
+
+**Example User Stories**
+   Recommendation-History
+* As a student when I search something I want to be recommended things that are related to my search so that I can be aware of them.
+* As a student I want to be able to filter the recommendation so that I can see the more related material.
+* As a teacher I want to be recommended the desired topics according to how many people desire them so that I can find more desired topics.
+* As a student I want the application to keep my search history so that I can reach to materials easily.
+* As a teacher I want I want to be able to send recommendations to the enrolled students anonymously so that they will learn more.
+        **Acceptance Criteria**  
+        -you cannot send more than 5 recommendations.  
+ 	-recommendations will last for 5 days.  
+	-recommendations will not have any priority.   
+* As a student I want to get recommendations from only my teachers so that I will not see irrevelant materials.
+* As a teacher I want my profile to be shown on the first page so that more people are going to visit my profile.  
+ **Acceptance Criteria** :  
+	      -your rating should be at least 4 out of 5.  
+	      -there must be at least 50 people that rated your profile.   
