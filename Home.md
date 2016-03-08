@@ -2,7 +2,7 @@
   * [Themes & Features](Themes & Features)
   * [User Stories](User Stories)
   * [Personas](Personas)
-  * [Evet](Domain Analysis)
+  * [Domain Analysis](Domain Analysis)
 
 # Team Members: #
 
