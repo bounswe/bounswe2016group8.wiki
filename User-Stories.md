@@ -64,3 +64,7 @@ A story should be small enough to be coded and tested within an iteration—idea
  **Acceptance Criteria** :  
 	      -your rating should be at least 4 out of 5.  
 	      -there must be at least 50 people that rated your profile.   
+
+### Notification, Feedback
+* As a user I want to be notified when a student asks a question or introduces a content on my topic, so that I don't need to check my topic's page all the time to find if there is a question or not. 
+ 
