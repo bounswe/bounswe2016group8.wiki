@@ -68,6 +68,7 @@ A story should be small enough to be coded and tested within an iteration—idea
 
 ### Notification, Feedback
 * As an instructor I want to be notified when a student asks a question or introduces a content on my topic, so that I don't need to check my topic's page all the time to find if there is a question or not. 
+
 **Acceptance Criteria:**
   - Notifications can be done by email or message. 
   - The topics should have a page to post questions by the students.
