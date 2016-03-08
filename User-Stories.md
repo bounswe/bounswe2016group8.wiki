@@ -76,4 +76,8 @@ A story should be small enough to be coded and tested within an iteration—idea
 * As a user I want to list the topics according to their rates, so that I can find a topic that's liked more by other students.
 * As an enrolled student to a topic I want to rate and review that topic so that I can show my opinions about the course and other people can benefit from it. 
 
+### Tags, Semantic Tag
+* As a user I want to add some tags to my topics I want to teach, so that people who are interested in these topics would find them easier. 
+* As a user I want to delete a tag assigned by me, so that when I change or add something to my topic, I can also change the tags in that relevant topic. 
+* As a user I want to search the topics according to their tag, so that I can find topics I'm trying to find easily 
  
