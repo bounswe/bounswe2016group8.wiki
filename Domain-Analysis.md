@@ -1,2 +1,2 @@
 ## Domain Analysis
-    In software engineering, domain analysis is the process of analyzing related products in a domain to find their commonplace and different parts. The idea is to find an appropriate family of systems or products in a domain which can then be refined into the particular desired system within the domain.
+In software engineering, domain analysis is the process of analyzing related products in a domain to find their commonplace and different parts. The idea is to find an appropriate family of systems or products in a domain which can then be refined into the particular desired system within the domain.
