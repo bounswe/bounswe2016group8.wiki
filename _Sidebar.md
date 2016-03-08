@@ -13,6 +13,7 @@
 # Project Materials: #
   * [Themes & Features](Themes & Features)
   * [User Stories](User Stories)
+  * [Personas](Personas)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
