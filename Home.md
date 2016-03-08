@@ -1,6 +1,7 @@
 # Project Materials: #
   * [Themes & Features](Themes & Features)
   * [User Stories](User Stories)
+  * [Personas](Personas)
 
 # Team Members: #
 
