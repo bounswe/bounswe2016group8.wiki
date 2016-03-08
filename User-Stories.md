@@ -59,7 +59,7 @@ A story should be small enough to be coded and tested within an iteration—idea
         -you cannot send more than 5 recommendations.  
  	-recommendations will last for 5 days.  
 	-recommendations will not have any priority.   
-* As a student I want to get recommendations from only my teachers so that I will not see irrevelant materials.
+* As a student I want to get recommendations from only my teachers so that I will not see irrelevant materials.
 * As a teacher I want my profile to be shown on the first page so that more people are going to visit my profile.  
  **Acceptance Criteria** :  
 	      -your rating should be at least 4 out of 5.  
@@ -74,5 +74,6 @@ A story should be small enough to be coded and tested within an iteration—idea
 
 ### Notification, Feedback
 * As a user I want to list the topics according to their rates, so that I can find a topic that's liked more by other students.
-* As a  
+* As an enrolled student to a topic I want to rate and review that topic so that I can show my opinions about the course and other people can benefit from it. 
+
  
