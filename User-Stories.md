@@ -107,4 +107,17 @@ A story should be small enough to be coded and tested within an iteration—idea
 * As a teacher, I want to see top rated topics so that I will learn what’s trending.
 * As a student, I want to rate topics so that teachers will have a feedback about their content.
 
- 
+ ### Multiple Language Support
+*As a foreign student, I want to see materials in a common language so that I will learn the concepts without being persuaded to learn another language.
+*As a foreign student, i want to be informed when there is a need to translate materials so that more people can get benefits out of the materials
+
+### Topic Page
+*As a student, I want to make search according to my interests so that I can easily find related materials.
+*As a student, I want to filter my search depending on teachers so that I can see only my favorite teachers' materials.
+*As a teacher, I want to make search according to my subject so that I can see the other related materials and courses opened and I can avoid to add same material.
+*As a teacher, I want to see mostly requested topics so that I can get a feedback for missing topics.
+
+### Browse Questions Page
+*As a student, I want to make search in questions so that I can see previously asked questions and learn what I need.
+*As a teacher, I want to make search in questions so that I can solve questions related to my profession.
+*As a teacher, I want to filter questions by solved and unsolved so that I can find solution-waiting questions.
