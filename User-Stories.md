@@ -62,9 +62,9 @@ A story should be small enough to be coded and tested within an iteration—idea
 
 * As a student I want to get recommendations from only my teachers so that I will not see irrelevant materials.
 * As a teacher I want my profile to be shown on the first page so that more people are going to visit my profile.  
-Acceptance Criteria:  
- * Your rating should be at least 4 out of 5.  
- * There must be at least 50 people that rated your profile.   
+**Acceptance Criteria:**
+  - Your rating should be at least 4 out of 5.  
+  - There must be at least 50 people that rated your profile.   
 
 ### Notification, Feedback
 * As an instructor I want to be notified when a student asks a question or introduces a content on my topic, so that I don't need to check my topic's page all the time to find if there is a question or not. 
