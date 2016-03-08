@@ -71,4 +71,8 @@ A story should be small enough to be coded and tested within an iteration—idea
 * As a user I want to send a direct message to another user, so that I can communicate with a user or instructor when I have a private question. 
 * As a user I want to follow an instructor, so that I can get notifications when they offer a new topic or content.
 * As a user I want to be notified when I have a feedback of my assignments or tests, so that I can easily see my progress. 
+
+### Notification, Feedback
+* As a user I want to list the topics according to their rates, so that I can find a topic that's liked more by other students.
+* As a  
  
