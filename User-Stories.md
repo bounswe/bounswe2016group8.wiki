@@ -68,6 +68,7 @@ Acceptance Criteria:
 
 ### Notification, Feedback
 * As an instructor I want to be notified when a student asks a question or introduces a content on my topic, so that I don't need to check my topic's page all the time to find if there is a question or not. 
+
 Acceptance Criteria:  
  * Notifications can be done by email or message. 
  * The topics should have a page to post questions by the students.
@@ -81,6 +82,7 @@ Acceptance Criteria:
 ### Rating
 * As a user I want to list the topics according to their rates, so that I can find a topic that's liked more by other students.
 * As an enrolled student to a topic I want to rate and review that topic so that I can show my opinions about the course and other people can benefit from it. 
+
 Acceptance Criteria:  
  * Only students that are following a specific topic can rate or review on that topic. 
  * Students can only review or rate one time. 
@@ -88,6 +90,7 @@ Acceptance Criteria:
 
 ### Tags, Semantic Tag
 * As an instructor I want to add some tags to my topics I want to teach, so that people who are interested in these topics would find them easier. 
+
 Acceptance Criteria:  
  * Topics have their own tags. 
  * Only the owner of the topic can assign tags to that topic. 
@@ -96,6 +99,7 @@ Acceptance Criteria:
 
 * As a user I want to delete a tag assigned by me, so that when I change or add something to my topic, I can also change the tags in that relevant topic. 
 * As a user I want to search the topics according to their tags semantically, so that I can find topics easily that I'm interested in.
+
 Acceptance Criteria:  
  * Multiple tags can be used when searching. 
  * Tags should be related to their topics.
