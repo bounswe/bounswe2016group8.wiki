@@ -80,4 +80,15 @@ A story should be small enough to be coded and tested within an iteration—idea
 * As a user I want to add some tags to my topics I want to teach, so that people who are interested in these topics would find them easier. 
 * As a user I want to delete a tag assigned by me, so that when I change or add something to my topic, I can also change the tags in that relevant topic. 
 * As a user I want to search the topics according to their tag, so that I can find topics I'm trying to find easily 
+
+### Sign up / Sign In
+* As a teacher, I want to know information about users who followed my topic.
+* As a teacher, I want to give some tests to users so that their login details are required.
+
+### User profile page 
+* As a student, I want to follow topics so that I can learn when someone adds something new.
+* As a student, I want to follow questions so that I will be notified when someone gives an answer.
+* As a teacher, I want to see top rated topics so that I will learn what’s trending.
+* As a student, I want to rate topics so that teachers will have a feedback about their content.
+
  
