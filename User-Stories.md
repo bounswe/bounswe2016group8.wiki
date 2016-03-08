@@ -47,8 +47,9 @@ A story should be small enough to be coded and tested within an iteration—idea
 
 **Source:** : [https://help.rallydev.com/writing-great-user-story](https://help.rallydev.com/writing-great-user-story)
 
-**Example User Stories**
-   Recommendation-History
+
+# User Stories For Our Project
+### Recommendation-History
 * As a student when I search something I want to be recommended things that are related to my search so that I can be aware of them.
 * As a student I want to be able to filter the recommendation so that I can see the more related material.
 * As a teacher I want to be recommended the desired topics according to how many people desire them so that I can find more desired topics.
