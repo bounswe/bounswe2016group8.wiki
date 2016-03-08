@@ -82,7 +82,6 @@ Acceptance Criteria:
 ### Rating
 * As a user I want to list the topics according to their rates, so that I can find a topic that's liked more by other students.
 * As an enrolled student to a topic I want to rate and review that topic so that I can show my opinions about the course and other people can benefit from it. 
-
 Acceptance Criteria:  
  * Only students that are following a specific topic can rate or review on that topic. 
  * Students can only review or rate one time. 
