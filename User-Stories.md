@@ -68,11 +68,9 @@ A story should be small enough to be coded and tested within an iteration—idea
 
 ### Notification, Feedback
 * As an instructor I want to be notified when a student asks a question or introduces a content on my topic, so that I don't need to check my topic's page all the time to find if there is a question or not. 
-
-**Acceptance Criteria:**
-  - Notifications can be done by email or message. 
-  - The topics should have a page to post questions by the students.
-  - The instructor can filter the notifications.
+  * Notifications can be done by email or message. 
+  * The topics should have a page to post questions by the students.
+  * The instructor can filter the notifications.
 
 * As a student I want to be notified when a new content is posted by the instructor on a topic I'm following so that I can stay up to date with my topics. 
 * As a user I want to send a direct message to another user, so that I can communicate with a user or instructor when I have a private question. 
@@ -82,15 +80,12 @@ A story should be small enough to be coded and tested within an iteration—idea
 ### Rating
 * As a user I want to list the topics according to their rates, so that I can find a topic that's liked more by other students.
 * As an enrolled student to a topic I want to rate and review that topic so that I can show my opinions about the course and other people can benefit from it. 
-Acceptance Criteria:  
  * Only students that are following a specific topic can rate or review on that topic. 
  * Students can only review or rate one time. 
  * Students can modify their own reviews or rates. 
 
 ### Tags, Semantic Tag
 * As an instructor I want to add some tags to my topics I want to teach, so that people who are interested in these topics would find them easier. 
-
-Acceptance Criteria:  
  * Topics have their own tags. 
  * Only the owner of the topic can assign tags to that topic. 
  * Tags will be used by the search engine.
@@ -98,8 +93,6 @@ Acceptance Criteria:
 
 * As a user I want to delete a tag assigned by me, so that when I change or add something to my topic, I can also change the tags in that relevant topic. 
 * As a user I want to search the topics according to their tags semantically, so that I can find topics easily that I'm interested in.
-
-Acceptance Criteria:  
  * Multiple tags can be used when searching. 
  * Tags should be related to their topics.
  * Semantic tagging should be used. 
