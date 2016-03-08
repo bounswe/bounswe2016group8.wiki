@@ -41,3 +41,4 @@ Schoology is a learning management system (very much like [lore](http://lore.com
 
 The main difference here is Schoology is rather a tool for teachers and instructions who work with an existing class or a course whereas in case of our project there may or may not be a class. One of our project's goals is to bring people together from all over the world who have similar interests around a topic and then offer them to opportunity to discuss their ideas and promote alacrity.
 
+Currently there are a lot of learning-teaching related websites in the industry yet most of them are MOOC (Massive Open Online Course) providers such as [coursera](http://www.coursera.com), [canopylab(http://canopylab.com/), [360training](http://www.360training.com/) which are quite alike in terms of functionality, Q-A(Question - Answer) websites such as [answers yahoo](https://answers.yahoo.com/), [Quora](https://www.quora.com/), [stack over flow](http://stackoverflow.com/). 
