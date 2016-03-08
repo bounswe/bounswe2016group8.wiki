@@ -12,13 +12,13 @@
 
 # Project Materials: #
   * [Themes & Features](Themes & Features)
+  * [User Stories](User Stories)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
   * [Software Development Life Cycle](Software Development Life Cycle)
   * [Five Dysfunctions of a Team](Five Dysfunctions of a Team)
   * [Scrum in 10 Minutes](Video Documentation 2)
-  * [User Stories](User Stories)
 
 # GitHub Tutorials: #
   * [Issue System](Issue System)
