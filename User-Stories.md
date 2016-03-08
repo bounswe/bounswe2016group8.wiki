@@ -109,15 +109,29 @@ A story should be small enough to be coded and tested within an iteration—idea
 
 ### Multiple Language Support
 * As a foreign student, I want to see materials in a common language so that I will learn the concepts without being persuaded to learn another language.
+ * Should use the English version of the site
+ * Should be registered to site
+* As a foreign student i want to be able to request for a translation of a certain material so that i can read it
 * As a foreign student, i want to be informed when there is a need to translate materials so that more people can get benefits out of the materials
+ * Should be an over 350 points user
+ * Open the TNF (Translation Notification Feature) 
 
 ### Topic Page
 * As a student, I want to make search according to my interests so that I can easily find related materials.
+ * Should have written at least 3 characters
+ * Don't use Non-English characters.
 * As a student, I want to filter my search depending on teachers so that I can see only my favorite teachers' materials.
+ * Should use tags that appointed to teachers by admins
 * As a teacher, I want to make search according to my subject so that I can see the other related materials and courses opened and I can avoid to add same material.
-* As a teacher, I want to see mostly requested topics so that I can get a feedback for missing topics.
+* As a teacher, I want to see mostly requested topics so that I can get an info for missing topics.
+ 
 
 ### Browse Questions Page
 * As a student, I want to make search in questions so that I can see previously asked questions and learn what I need.
+ * Should be a registered student to see solutions
 * As a teacher, I want to make search in questions so that I can solve questions related to my profession.
+ * Must be a registered and approved teacher
+ * Solution must be in 300 characters long
 * As a teacher, I want to filter questions by solved and unsolved so that I can find solution-waiting questions.
+ 
+ 
