@@ -55,7 +55,7 @@ A story should be small enough to be coded and tested within an iteration—idea
 * As a teacher I want to be recommended the desired topics according to how many people desire them so that I can find more desired topics.
 * As a student I want the application to keep my search history so that I can reach to materials easily.
 * As a teacher I want I want to be able to send recommendations to the enrolled students anonymously so that they will learn more.   
-**Acceptance Criteria:  **
+**Acceptance Criteria:**
    - Recommendations will last for 5 days.  
    - Recommendations will not have any priority.   
    - You cannot send more than 5 recommendations.
