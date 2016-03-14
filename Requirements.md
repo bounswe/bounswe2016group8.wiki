@@ -23,20 +23,20 @@
     (Her topicte discussion page, glossary page, referans page olmalı)
     * **1.3.1** 
     * **1.3.2** 
-    * **1.3.3** Discussion Page
+    * **1.3.3 Discussion Page**
       * **1.3.3.1** 
       * **1.3.3.2** 
       * **1.3.3.3** 
-    * **1.3.4** Glossary Page
+    * **1.3.4 Glossary Page**
       * **1.3.4.1** 
       * **1.3.4.2** 
       * **1.3.4.3**  
-    * **1.3.5** Reference Page
+    * **1.3.5 Reference Page**
       * **1.3.5.1** 
       * **1.3.5.2** 
       * **1.3.5.3** 
 
-  * **1.4   Connection & Feedback **
+  * **1.4   Connection & Feedback**
     * **1.4.1** 
     * **1.4.2** 
 
