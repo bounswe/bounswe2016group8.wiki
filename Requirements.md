@@ -20,7 +20,7 @@
     * **1.2.2** 
 
   * **1.3   Topics**
-    (Her topicte discussion page, glossary page, referans page olmalı)
+    (Her topicte discussion page, glossary page, referans page olmalı - Ratingleri olmalı)
     * **1.3.1** 
     * **1.3.2** 
     * **1.3.3 Discussion Page**
@@ -35,16 +35,22 @@
       * **1.3.5.1** 
       * **1.3.5.2** 
       * **1.3.5.3** 
+    * **1.3.6 Ratings**
+      * **1.3.6.1** 
+      * **1.3.6.2** 
 
   * **1.4   Connection & Feedback**
     * **1.4.1** 
     * **1.4.2** 
 
   * **1.5   Searching & Tagging**
-    * **1.5.1** 
-    * **1.5.2** 
-     * **1.5.2.1**
-     * **1.5.2.2** 
+    * **1.5.1** Searching and tagging system shall provide semantic tagging.
+    * **1.5.2** Users shall be able to search the topics according to their name, tags, and instructors.
+    * **1.5.3** Users shall be able to filter the topics according to their name, tags, instructors, and ratings.
+    * **1.5.4** Only the creator of a topic shall add a tag to his/her topic. 
+    * **1.5.5** Users shall be able to add or delete the tags that they assign on the topics that they create.
+    * **1.5.6** Each topic shall hold limited number of tags.
+    * **1.5.7** Users should be able to report the irrelevant tags to the system. 
 
   * **1.6   Recommendation**
     * **1.6.1**	
