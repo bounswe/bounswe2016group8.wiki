@@ -37,9 +37,9 @@
       * **1.3.5.3** 
     * **1.3.6 Ratings**
       * **1.3.6.1** Users shall be able rate the topics that they are following.
-        * **1.3.6.1.1** User shall rate a topic once.
+        * **1.3.6.1.1** Users shall rate a topic once.
       * **1.3.6.2** If the users follow a topic, they shall be able to rate its instructor.
-        * **1.3.6.1.1** User shall rate an instructor once.
+        * **1.3.6.1.1** Users shall rate an instructor once.
       * **1.3.6.3** Users shall be able to change their previous rate on a topic or an instructor.
 
   * **1.4   Connection & Feedback**
