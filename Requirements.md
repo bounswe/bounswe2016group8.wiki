@@ -40,8 +40,13 @@
       * **1.3.6.2** 
 
   * **1.4   Connection & Feedback**
-    * **1.4.1** 
-    * **1.4.2** 
+    * **1.4.1** Users shall receive the notifications through email.  
+    * **1.4.2** Users shall be able to follow instructors.
+      * **1.4.2.1** When an instructor opens a new topic, his/her followers shall receive notification.
+      * **1.4.2.2** Users shall be able to unfollow intructors.
+    * **1.4.3** When a new content is added to a topic page, users shall receive notification if they are following this topic.
+    * **1.4.4** Users shall be able to send messages to other users. 
+    * **1.4.5** When the test results of a topic are announced, users shall receive notification, if they took the test. 
 
   * **1.5   Searching & Tagging**
     * **1.5.1** Searching and tagging system shall provide semantic tagging.
