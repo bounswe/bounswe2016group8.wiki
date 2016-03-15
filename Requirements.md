@@ -45,26 +45,32 @@
 
   * **1.3   Topics**
     (Her topicte discussion page, glossary page, referans page olmalı - Ratingleri olmalı)
-    * **1.3.1** 
-    * **1.3.2** 
-    * **1.3.3 Discussion Page**
-      * **1.3.3.1** 
-      * **1.3.3.2** 
-      * **1.3.3.3** 
-    * **1.3.4 Glossary Page**
+    * **1.3.1 Searching Page**
+       * **1.3.1.1** Users shall be able to search topics within tags or name of topic.
+       * **1.3.1.2** Users shall be able to filter searched Topics
+          * **1.3.1.2.1** Users shall be able to filter by Teacher
+          * **1.3.1.2.2** Users shall be able to filter within a time duration
+          * **1.3.1.2.3** Users shall be able to filter by Rating
+    * **1.3.2 Discussion Page**
+      * **1.3.2.1** Students shall be able to ask questions about topic 
+      * **1.3.2.2** Teachers shall be able to answer the questions
+      * **1.3.2.3** Users shall be able to rate questions
+          * **1.3.2.3.1** Top scored questions should be placed at the Sidebar
+    * **1.3.3 Glossary Page**
+      * **1.3.3.1** Teacher shall be able to edit a Glossary Page of the topic
+      * **1.3.3.2** Teacher shall be able to link the words in the lecture with Glossary Page
+         * **1.3.3.2.1** Users should see a hover-box from Glossary 
+      * **1.3.3.3**  
+    * **1.3.4 Reference Page**
       * **1.3.4.1** 
       * **1.3.4.2** 
-      * **1.3.4.3**  
-    * **1.3.5 Reference Page**
-      * **1.3.5.1** 
-      * **1.3.5.2** 
-      * **1.3.5.3** 
-    * **1.3.6 Ratings**
-      * **1.3.6.1** Users shall be able rate the topics that they are following.
-        * **1.3.6.1.1** Users shall rate a topic once.
-      * **1.3.6.2** If the users follow a topic, they shall be able to rate its instructor.
-        * **1.3.6.1.1** Users shall rate an instructor once.
-      * **1.3.6.3** Users shall be able to change their previous rate on a topic or an instructor.
+      * **1.3.4.3** 
+    * **1.3.5 Ratings**
+      * **1.3.5.1** Users shall be able rate the topics that they are following.
+        * **1.3.5.1.1** Users shall rate a topic once.
+      * **1.3.5.2** If the users follow a topic, they shall be able to rate its instructor.
+        * **1.3.5.1.1** Users shall rate an instructor once.
+      * **1.3.5.3** Users shall be able to change their previous rate on a topic or an instructor.
 
   * **1.4   Connection & Feedback**
     * **1.4.1** Users shall receive the notifications through email.  
