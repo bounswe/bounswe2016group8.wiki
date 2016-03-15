@@ -109,10 +109,6 @@
     * **1.7.2**     
     * **1.7.3**    
 
-  * **1.8   Mobile Application**
-    * **1.8.1**	
-    * **1.8.2**	
-
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
