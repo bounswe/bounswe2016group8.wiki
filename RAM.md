@@ -1,1 +1,1 @@
-[RAM](https://docs.google.com/spreadsheets/d/17NH-DvNp9IQ4VkjaTQKyts2lwsQT-aJzaGYL-sWjVPQ/edit#gid=0).
+[RAM](https://docs.google.com/spreadsheets/d/17NH-DvNp9IQ4VkjaTQKyts2lwsQT-aJzaGYL-sWjVPQ/edit#gid=0)
