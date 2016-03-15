@@ -9,15 +9,39 @@
 
 * **1.Functional Requirements**
   * **1.1   Sign Up & Account Management**
-    * **1.1.1**         
-      * **1.1.1.1** 
-      * **1.1.1.2** 
-    * **1.1.2**   
-    * **1.1.3**    
+    * **1.1.1** Guests shall register/log in with an e-mail & password, or with their Facebook account.
+    * **1.1.2** Users shall reset their password if necessary.   
+    * **1.1.3** Users shall set a profile photo. 
+    * **1.1.5** Users shall have a user type(student or teacher).
+    * **1.1.6** Users shall have a profile page where basic information and activity are written.
+    * **1.1.7** Users shall deactivate their account.
+    * **1.1.8** The system shall protect profile information of users.
+    * **1.1.9** Users shall set a profile photo. 	
 
-  * **1.2   Users**
-    * **1.2.1**  
-    * **1.2.2** 
+
+  * **1.2   User Profile Pages**
+    * **1.2.1** Users shall choose ‘student’ user type to explore the inventory.
+       * **1.2.1.1** Students shall see their ratings, followed topics and questions on their profile pages. 
+       * **1.2.1.2** Students shall follow topics and questions. 
+          * **1.2.1.2.1** The system shall notify teacher whose content is being followed. 
+       * **1.2.1.3** Students shall take exams created by teachers.
+          * **1.2.1.3.1** The system shall change a user’s rating.
+          * **1.2.1.3.2** Students shall take the same exam more than once. 
+             * **1.2.1.3.2.1** The system shall accept the results of last attempt. 
+       * **1.2.1.4** Students shall rate topics and questions.
+          * **1.2.1.4.1** The system shall sort topics and questions in order by rating.
+       * **1.2.1.5** Students shall see the notifications on activity section.
+          * **1.2.1.5.1** The system shall inform when followed content is updated.
+       * **1.2.1.6** Students shall explore other profile pages or topics & questions from search bar.
+    * **1.2.2** Users shall choose ‘teacher’ user type to create inventory.
+       * **1.2.2.1** Teachers shall reward a student to be a teacher.
+          * **1.2.2.1.1** The system shall change type of users if requirements are provided.
+       * **1.2.2.2** Teachers shall have a rating based on the contribution. 
+       * **1.2.2.3** Teachers shall create topics, questions and exams.
+          * **1.2.2.3.1** The system shall require tags for created content.
+       * **1.2.2.4** Teachers shall see followers list and rating of contents they created. 
+       * **1.2.2.5** Teachers shall search other topics & questions.
+
 
   * **1.3   Topics**
     (Her topicte discussion page, glossary page, referans page olmalı - Ratingleri olmalı)
