@@ -121,5 +121,3 @@
   * **2.3 Usability**
     * **2.3.1** Help and ask option shall be done.
     * **2.3.2**
-  * **2.4 Language**
-    * **2.4.1** 
