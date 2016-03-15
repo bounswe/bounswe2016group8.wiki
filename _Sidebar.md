@@ -16,6 +16,7 @@
   * [Personas](Personas)
   * [Domain Analysis](Domain Analysis)
   * [Requirements](Requirements)
+  * [Communication Plan](Communication Plan)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
