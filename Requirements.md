@@ -85,8 +85,12 @@
     * **1.5.7** Users should be able to report the irrelevant tags to the system. 
 
   * **1.6   Recommendation**
-    * **1.6.1**	
-    * **1.6.2**	
+    * **1.6.1**	When users search, related materials shall be recommended by the system.
+    * **1.6.2**	Users shall be able to filter recommendations.
+    * **1.6.3** Desired topics shall be recommended to instructors according to the amount of users that desire it.
+    * **1.6.4** Instructors shall be able to recommend materials anonymously to their students.
+    * **1.6.5** Students shall be able to restrict recommendations to their instructors.
+    * **1.6.6** Instructors shall be able to request to be shown on the first page of search.
 
   * **1.7 Home Page**
     * **1.7.1**	
