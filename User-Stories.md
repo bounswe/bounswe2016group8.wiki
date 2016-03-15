@@ -124,6 +124,8 @@ A story should be small enough to be coded and tested within an iteration—idea
  * Should use tags that appointed to teachers by admins
 * As a teacher, I want to make search according to my subject so that I can see the other related materials and courses opened and I can avoid to add same material.
 * As a teacher, I want to see mostly requested topics so that I can get an info for missing topics.
+* As a teacher, I want to post topics about any content, so that I cannot be limited.
+* As a user, I want to report topics that are offensive to some group of people, so that I can feel comfortable about the website.
  
 
 ### Browse Questions Page
