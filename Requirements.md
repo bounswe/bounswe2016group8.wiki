@@ -20,6 +20,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
 * **Topic:** A content that is created by a teacher. Topics may contain text, images, videos etc. 
 * **Rate:** Assigning a positive integer value to a topic, comment or a user as a feedback for the contributions it/he/she had made to the system.
 * **Rating(of a user/topic/comment):** The avarage of all the numbers that were assigned(rated) to a user/topic/comment.  
+* **Discussion Page:** Page associated with a topic page on which students and teachers can either comment, ask questions about the topic or discuss relevant subjects with topic.
 
 # Requirements #
 
