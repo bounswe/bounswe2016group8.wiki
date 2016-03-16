@@ -60,11 +60,9 @@
       * **1.3.3.1** Teacher shall be able to edit a Glossary Page of the topic
       * **1.3.3.2** Teacher shall be able to link the words in the lecture with Glossary Page
          * **1.3.3.2.1** Users should see a hover-box from Glossary 
-      * **1.3.3.3**  
     * **1.3.4 Reference Page**
-      * **1.3.4.1** 
-      * **1.3.4.2** 
-      * **1.3.4.3** 
+      * **1.3.4.1** References from teacher should collected together in a page
+      * **1.3.4.2** Teacher shall be able to add some extra content about the topic to the page
     * **1.3.5 Ratings**
       * **1.3.5.1** Users shall be able rate the topics that they are following.
         * **1.3.5.1.1** Users shall rate a topic once.
@@ -111,10 +109,32 @@
     * **1.6.6** Instructors shall be able to request to be shown on the first page of search.
 
   * **1.7 Home Page**
-    * **1.7.1**	
-    * **1.7.2**     
-    * **1.7.3**    
-
+    * **1.7.1**	Home page should have two sidebars; the left as Categories and the Right as Hot Topics.
+      * **1.7.1.1**  Categories should have general Tags of the Topics and Teachers section
+        * **1.7.1.1.1** Users shall be able to see a list of Topics at that category by clicking on.
+        * **1.7.1.1.2**  Categories should have a teachers section
+          * **1.7.1.1.2.1** Users shall be able to see a list of Teachers with information of them
+            * **1.7.1.1.2.1.1** The list of teachers should be grouped by Teachers profession
+            * **1.7.1.1.2.1.2** The list of teachers should be ordered by ratings 
+      * **1.7.1.2**  Hot topics sidebar should consist of the top 5 or 10 topics.
+        * **1.7.1.2.1** The sidebar should be divided into some parts
+          * **1.7.1.2.1.1** Users should be able to see general hot topics
+          * **1.7.1.2.1.2** Users should be able to see hot topics about a category.
+          * **1.7.1.2.1.3** Users should be able to reach the topics page by clicking on.      
+    * **1.7.2**  Home page should have a searching text box and a search button.
+      * **1.7.2.1** Search button should send the User to topics search page
+      * **1.7.2.2** User shall be able to see recommended words after 3 character
+    * **1.7.3**  User should be able to see random topics with images but grouped by categories in the Home page.
+    * **1.7.4**  Home page should have profile summary section for registered users.
+      * **1.7.4.1** Users shall be able to see a summary of their profile.
+        * **1.7.4.1.1** Users shall be able to see their point.
+        * **1.7.4.1.2** Users shall be able to see recommended topics.
+        * **1.7.4.1.3** Users shall be able to see a short history.
+          * **1.7.4.1.3.1** Users shall be able to see last seen topic.
+          * **1.7.4.1.3.2** Users shall be able to see last taken exam.
+    * **1.7.5**  Home page should have contact information section.
+    * **1.7.6**  Home page should have social links section
+      * **1.7.6.1** Users shall be able to reach social pages of the site by clicking on.
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
