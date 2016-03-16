@@ -138,15 +138,15 @@
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
-    * **2.1.1** 
-    * **2.1.2** 
-    * **2.1.3** 
+    * **2.1.1** Multiple language options shall be available.
+    * **2.1.2** Search history up to a month shall be available.
+    * **2.1.3** Mobile and web version shall be available.
   * **2.2 Security and Reliability**
-    * **2.2.1** 
-    * **2.2.2** 
+    * **2.2.1** Users shall be able to set their privacy settings.
+    * **2.2.2** Users shall be able to make their profiles invisible by others.
   * **2.3 Usability**
     * **2.3.1** Help and ask option shall be done.
-    * **2.3.2**
+    * **2.3.2** Students shall be able to chat online with instructors.
   * **2.4 Language**
     * **2.3.1** The Common Language should be English
     * **2.3.2** The Characters Used should be English characters
