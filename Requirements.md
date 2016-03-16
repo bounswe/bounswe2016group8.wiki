@@ -6,8 +6,6 @@ This platform will enable teachers or in this context, people who wish to share 
 
 Since semantic tagging - possibly file system - will be used, a person may search a topic of his/her interest using keywords related to the subject. Also we place great importance on the quality of a feedback system as it provides information and observations about a performance, a paper or in our case content of a topic. Teachers may provide feedback to learners and vice versa, so that the users of our project can improve in the future.
 
-% # Background #
-
 # Glossary #
 
 * **Guest:** An individual who can only access a limited part of the website.
@@ -60,7 +58,6 @@ Since semantic tagging - possibly file system - will be used, a person may searc
 
 
   * **1.3   Topics**
-    (Her topicte discussion page, glossary page, referans page olmalı - Ratingleri olmalı)
     * **1.3.1 Searching Page**
        * **1.3.1.1** Users shall be able to search topics within tags or name of topic.
        * **1.3.1.2** Users shall be able to filter searched Topics
