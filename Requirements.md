@@ -10,6 +10,16 @@ Since semantic tagging - possibly file system - will be used, a person may searc
 
 # Glossary #
 
+* **Guest:** An individual who can only access a limited part of the website.
+* **User:** Anyone who interacts with the website.
+* **Register:** Providing a unique e-mail address(that was not used during a prior registration operation) and setting a password, thus creating an e-mail--password pair for the system. Then being recognized as a registered user.
+* **Log in:** Providing an e-mail address -- password pair that was used during a registration operation, in order to be able to access and interact with a bigger part of the website than a guest.
+* **Teacher:** A registered user who has authorization to create new content.
+* **Student:** A registered user who is not a teacher (who has no authorization to create and/or update content), who can interact with the content provided by teachers.
+* **Follower(of some teacher(s) ):** Registered users who are notified by e-mail when a particular teacher or a group of teachers create or update content.
+* **Topic:** A content that is created by a teacher. Topics may contain text, images, videos etc. 
+* **Rate:** Assigning a positive integer value to a topic, comment or a user as a feedback for the contributions it/he/she had made to the system.
+* **Rating(of a user/topic/comment):** The avarage of all the numbers that were assigned(rated) to a user/topic/comment.  
 
 # Requirements #
 
