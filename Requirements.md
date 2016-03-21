@@ -28,7 +28,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.1.1** Guests shall register/log in with an e-mail & password, or with their Facebook account.
     * **1.1.2** Users shall reset their password if necessary.   
     * **1.1.3** Users shall set a profile photo. 
-    * **1.1.5** Users shall have a user type(student or teacher).
+    * **1.1.5** Users shall choose a user type(student or teacher).
     * **1.1.6** Users shall have a profile page where basic information and activity are written.
     * **1.1.7** Users shall deactivate their account.
     * **1.1.8** The system shall protect profile information of users.
