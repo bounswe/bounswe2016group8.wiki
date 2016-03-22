@@ -7,6 +7,7 @@
   * [Software Development Project Plan](Software Development Project Plan)
   * [Communication Plan](Communication Plan)
   * [RAM](RAM)
+  * [Use Cases](Use Cases)
 
 # Team Members: #
 
