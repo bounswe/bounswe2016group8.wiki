@@ -19,6 +19,7 @@
   * [Software Development Project Plan](Software Development Project Plan)
   * [Communication Plan](Communication Plan)
   * [RAM](RAM)
+  * [Use Cases](Use Cases)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
