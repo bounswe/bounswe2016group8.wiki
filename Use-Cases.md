@@ -104,3 +104,33 @@
 
 * System will display the updated average rating of the object(topic, question or teacher).
 * User will be forbidden to rate the same object once again unless he/she cancels his/her previous rating.
+
+
+### Use Case 6 ###
+**Name:** Create Topic
+
+**Actor:** Teacher
+
+**Goal:** Creating a topic
+
+**Preconditions:**
+
+* Teacher must be logged in.
+
+**Steps:** 
+
+* Teacher types the topic name(a.k.a topic's title).
+* Teacher writes an introduction for the topic.
+* Teacher uploads the content of his/her choice(Choices are images, text or video).
+* Teacher puts on some tags that he/she thinks are suitable for the topic he/she intends to create.
+* Teacher may make a quiz about the topic.
+
+**Post Conditions:**
+* Registered users can display the topic.
+* Registered users can comment on the topic.
+* Registered users can report the topic.
+* Registered users can search the story with topics title and the tags.
+* The teacher who created the topic may add or erase content from the topic.
+* Registered users can ask questions and post messages on the discussion page of the topic.
+* User will be forbidden to rate the same object once again unless he/she cancels his/her previous rating.
+
