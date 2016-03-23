@@ -26,3 +26,40 @@
 * Guest becomes a user.
 * User can log in by email and password.
 * User can log in by phone number and password.
+
+###Use Case 2###
+**Name:** Log in
+
+**Actor:** User
+
+**Goal:** Logging into the system
+
+**Preconditions** : 
+* User must enter a valid phone number or email.
+* User must enter the matching password of the email or the phone number.
+
+**Steps**
+* User enters their phone number or email or username with the matching password.
+* System checks whether the given information exists in the system.
+
+**Post Conditions** : 
+* If the given information does not exist in the system, the system asks to log in again.
+
+### Use Case 3 ###
+**Name:** Search
+
+**Actor:** User
+
+**Goal:** Search topics by the given keyword
+
+**Preconditions**:
+* User must enter at least 3 characters.
+* The given keyword must have at least 2 subsequent characters that are not white space.
+
+**Steps**:
+* System must search the topics by an algorithm which brings the recommended and related topics to the top.
+
+**Post Condition** : 
+* System must show a message about the details of search.
+* System must ask for a proper keyword when the given keyword is not a valid one.
+
