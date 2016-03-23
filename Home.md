@@ -8,6 +8,7 @@
   * [Communication Plan](Communication Plan)
   * [RAM](RAM)
   * [Use Cases](Use Cases)
+  * [Use Case Diagram](Use Case Diagram)
 
 # Team Members: #
 
