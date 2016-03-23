@@ -63,3 +63,25 @@
 * System must show a message about the details of search.
 * System must ask for a proper keyword when the given keyword is not a valid one.
 
+### Use Case 4 ###
+**Name:** Deactivating a Profile
+
+**Actor:** User
+
+**Goal:** Deactivating a profile
+
+**Preconditions** 
+* User must enter the password.
+* User must enter the same password again.
+* User must enter the code that is sent by the system through phone or email.
+
+**Steps** :
+
+* The system will send a verification message through phone and email.
+* The user's profile will be deactivated.
+
+**Post Condition** : 
+
+* The profile gets deactivated.
+* The profile will not be deactivated if the verification code is not entered, or if the passwords are not matching, or if the password is wrong.
+ 
