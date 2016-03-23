@@ -132,5 +132,4 @@
 * Registered users can search the story with topics title and the tags.
 * The teacher who created the topic may add or erase content from the topic.
 * Registered users can ask questions and post messages on the discussion page of the topic.
-* User will be forbidden to rate the same object once again unless he/she cancels his/her previous rating.
-
+* Registered users may take on quizzes(if there are any) and see how well they scored.
