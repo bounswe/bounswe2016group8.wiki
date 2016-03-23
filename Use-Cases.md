@@ -85,3 +85,21 @@
 * The profile gets deactivated.
 * The profile will not be deactivated if the verification code is not entered, or if the passwords are not matching, or if the password is wrong.
  
+### Use Case 5 ###
+**Name:** Rate
+
+**Actor:** Registered User(Student or Teacher)
+
+**Goal:** Rating a topic teacher or a question.
+
+**Preconditions:**
+* User must be logged in.
+* User must be browsing the page on which question/topic is posted.
+
+**Steps:** 
+
+* User assigns an integer between 1 and 5(both inclusive) as a feedback for the contribution that the object of rating makes to the community. 
+
+**Postconditions:**
+
+* System will display the updated average rating of the object(topic, question or teacher).
