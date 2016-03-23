@@ -100,6 +100,7 @@
 
 * User assigns an integer between 1 and 5(both inclusive) as a feedback for the contribution that the object of rating makes to the community. 
 
-**Postconditions:**
+**Post Conditions:**
 
 * System will display the updated average rating of the object(topic, question or teacher).
+* User will be forbidden to rate the same object once again unless he/she cancels his/her previous rating.
