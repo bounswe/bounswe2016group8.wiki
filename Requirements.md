@@ -103,22 +103,16 @@ Since semantic tagging - possibly file system - will be used, a person may searc
   * **1.6   Recommendation**
     * **1.6.1**	When users search, related materials shall be recommended by the system.
        * **1.6.1.1** The system shall record users' history search.
-       * **1.6.1.2** The system shall notify related instructors when some certain topic is searched more than 1000 times. 
+       * **1.6.1.2** The system shall notify related teachers when some certain topic is searched more than 1000 times. 
     * **1.6.2**	Users shall be able to filter recommendations.
        * **1.6.2.1** Users shall have recommendation settings.
        * **1.6.2.2** Users shall be notified when their recommendation settings are changed by the system.
-    * **1.6.3** Desired topics shall be recommended to instructors according to the amount of users that desire it.
-       * **1.6.3.1** Instructors shall be able to see the most common keywords used in searching of related topics.
-       * **1.6.3.2** Instructors shall be able to create surveys.
-       * **1.6.3.3** Users shall be able to chat with instructors without enrolling to the class.
-    * **1.6.4** Instructors shall be able to recommend materials anonymously to their students.
-       * **1.6.4.1** Instructors shall be able to see enrolled students profiles.
-       * **1.6.4.2** Instructors shall be able to see students' history search.
-       * **1.6.4.3** Instructors shall be able to notified when their topics are searched.
-          * **1.6.4.3.1** Instructors shall be able to see how many times each of their topics is searched.
-       * **1.6.4.4** Instructors shall be able to see what classes that students have enrolled are
-    * **1.6.5** Students shall be able to restrict recommendations to their instructors.
-    * **1.6.6** Instructors shall be able to request to be shown on the first page of search.
+    * **1.6.3** Teachers shall be able to recommend materials anonymously to their students.
+       * **1.6.3.1** Teachers shall be able to see their follower's history.
+       * **1.6.3.2** Teachers shall be able to notified when their topics are searched.
+          * **1.6.3.2.1** Teachers shall be able to see how many times each of their topics is searched.
+       * **1.6.3.3** Teachers shall be able to see what topics that students are following.
+    * **1.6.4** Students shall be able to restrict recommendations to their teachers.
 
   * **1.7 Home Page**
     * **1.7.1**	Home page should have two sidebars; the left as Categories and the Right as Trending Topics.
