@@ -38,3 +38,4 @@
   * [Meeting 4 on 08.03.2016](Meeting4)
   * [Meeting 5 on 15.03.2016](Meeting5)
   * [Meeting 6 on 21.03.2016](Meeting6)
+  * [Meeting 7 on 28.03.2016](Meeting7)
