@@ -1,5 +1,5 @@
 1. Main Diagram
-![](http://i.imgur.com/c43NSFE.png)
+![](http://i.imgur.com/aC7JEbq.png)
 
 2. Register / Login 
 ![](http://i.imgur.com/bUPrh7V.png)
