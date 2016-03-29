@@ -92,4 +92,4 @@
 1. If all the inputs correct, the topic is created.
 2. If not all inputs are entered, the user receives an error and the system doesn't create a new topic.
 
-![]()
+![](http://i.imgur.com/PmaMPLQ.png)
