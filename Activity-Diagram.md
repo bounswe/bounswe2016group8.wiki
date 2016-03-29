@@ -1,29 +1,29 @@
 1. Main Diagram
-![](http://imgur.com/c43NSFE)
+![](http://i.imgur.com/c43NSFE.png)
 
 2. Register / Login 
-![](http://imgur.com/bUPrh7V)
+![](http://i.imgur.com/bUPrh7V.png)
 
 3. Search Topic
-![](http://imgur.com/abafdwn)
+![](http://i.imgur.com/abafdwn.png)
 
 4. View Topic
-![](http://imgur.com/2AF7qFF)
+![](http://i.imgur.com/2AF7qFF.png)
 
 5. View Discussion Page
-![](http://imgur.com/hts1ASu)
+![](http://i.imgur.com/hts1ASu.png)
 
 6. View Profile
-![](http://imgur.com/afjRGvr)
+![](http://i.imgur.com/afjRGvr.png)
 
 7. Add Comment
-![](http://imgur.com/RiIwdA5)
+![](http://i.imgur.com/RiIwdA5.png)
 
 8. Edit Comment
-![](http://imgur.com/1wlN5Vg)
+![](http://i.imgur.com/1wlN5Vg.png)
 
 9. Create Topic
-![](http://imgur.com/FIKZZgM)
+![](http://i.imgur.com/FIKZZgM.png)
 
 10. Edit Topic 
 ![](http://i.imgur.com/c43NSFE.png)
