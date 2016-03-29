@@ -20,6 +20,7 @@
   * [Communication Plan](Communication Plan)
   * [RAM](RAM)
   * [Use Cases](Use Cases)
+  * [Activity Diagram](Activity Diagram)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
