@@ -26,4 +26,4 @@
 ![](http://imgur.com/FIKZZgM)
 
 10. Edit Topic 
-![](http://imgur.com/c43NSFE)
+![](http://i.imgur.com/c43NSFE.png)
