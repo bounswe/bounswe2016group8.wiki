@@ -43,4 +43,4 @@
 1. If the user's inputs are valid, the user is directed to the homepage.
 2. If the user's inputs are not valid, the user receives an error message, and stays on the login page.
 
-![]()
+![](http://i.imgur.com/eQ5tIkj.png)
