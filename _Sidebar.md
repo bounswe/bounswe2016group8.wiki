@@ -21,6 +21,7 @@
   * [RAM](RAM)
   * [Use Cases](Use Cases)
   * [Activity Diagram](Activity Diagram)
+  * [Sequence Diagram](Sequence Diagram)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
