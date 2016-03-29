@@ -44,3 +44,27 @@
 2. If the user's inputs are not valid, the user receives an error message, and stays on the login page.
 
 ![](http://i.imgur.com/eQ5tIkj.png)
+
+
+## Sequence Diagram 3
+
+**Name: Search**
+
+**Actor: Registered Users**
+
+**Goal: Search a topic.**
+
+**Preconditions: The user must have been registered.**
+
+**Steps:**
+
+1. User opens the website.
+2. User enters the search text on the search box and clicks the search button.
+3. The system finds the relevant topics.
+
+**Post Conditions:**
+
+1. If at least one topic is found according to the search keyword, the system lists these topics.
+2. If no topic is found, the user receives an error message.
+
+![]()
