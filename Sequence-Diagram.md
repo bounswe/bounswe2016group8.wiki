@@ -1,11 +1,11 @@
 # Sequence Diagrams
 ## Sequence Diagram 1
 
-**Name: Sign Up**
+**Name:** Sign Up
 
-**Actor: Guest**
+**Actor:** Guest
 
-**Goal: Registering to the system**
+**Goal:** Registering to the system
 
 **Steps:**
 
@@ -24,13 +24,13 @@
 
 ## Sequence Diagram 2
 
-**Name: Login**
+**Name:** Login
 
-**Actor: Registered Users**
+**Actor:** Registered Users
 
-**Goal: Login to the System**
+**Goal:** Login to the System
 
-**Preconditions: The user must have been registered.**
+**Preconditions:** The user must have been registered.
 
 **Steps:**
 
@@ -48,13 +48,13 @@
 
 ## Sequence Diagram 3
 
-**Name: Search**
+**Name:** Search
 
-**Actor: Registered Users**
+**Actor:** Registered Users
 
-**Goal: Search a topic.**
+**Goal:** Search a topic.
 
-**Preconditions: The user must have been registered.**
+**Preconditions:** The user must have been registered.
 
 **Steps:**
 
