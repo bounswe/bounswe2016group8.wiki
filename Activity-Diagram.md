@@ -17,10 +17,10 @@
 ![](http://i.imgur.com/afjRGvr.png)
 
 7. Add Comment
-![](http://i.imgur.com/RiIwdA5.png)
+![](http://i.imgur.com/r7sj0mi.png)
 
 8. Edit Comment
-![](http://i.imgur.com/1wlN5Vg.png)
+![](http://i.imgur.com/yxVdw7r.png)
 
 9. Create Topic
 ![](http://i.imgur.com/FIKZZgM.png)
