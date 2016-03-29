@@ -9,6 +9,7 @@
   * [RAM](RAM)
   * [Use Cases](Use Cases)
   * [Use Case Diagram](Use Case Diagram)
+  * [Class Diagram](Class Diagram)
   * [Activity Diagram](Activity Diagram)
   * [Sequence Diagram](Sequence Diagram)
 
