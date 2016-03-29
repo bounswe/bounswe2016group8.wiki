@@ -43,7 +43,7 @@
 1. If the user's inputs are valid, the user is directed to the homepage.
 2. If the user's inputs are not valid, the user receives an error message, and stays on the login page.
 
-![](http://i.imgur.com/eQ5tIkj.png)
+![](http://i.imgur.com/5tPrxsz.png)
 
 
 ## Sequence Diagram 3
@@ -67,4 +67,4 @@
 1. If at least one topic is found according to the search keyword, the system lists these topics.
 2. If no topic is found, the user receives an error message.
 
-![]()
+![](http://i.imgur.com/W5qct13.png)
