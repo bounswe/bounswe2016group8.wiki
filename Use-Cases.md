@@ -1,3 +1,7 @@
+# Use Case Diagram #
+![Use Case Diagram](https://github.com/ahmetenes/myRepforImage/blob/master/Use%20Case%20Diagram.png?raw=true)
+
+
 # Use Cases #
 ###Use Case 1 ###
 **Name:** Sign up
