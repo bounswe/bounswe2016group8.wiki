@@ -19,4 +19,4 @@
 
 1. Guest is now a user of the system.
 
-
+![](http://i.imgur.com/4vPonmH.png)
