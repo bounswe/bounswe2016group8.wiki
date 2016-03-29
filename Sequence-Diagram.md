@@ -116,4 +116,4 @@
 1. If the comment is a reply to another comment, the new comment is displayed under the replied comment.
 2. If the comment is a new comment in the discussion page, the new comment is displayed under other comments.
 
-![]()
+![](http://i.imgur.com/uCkbDRX.png)
