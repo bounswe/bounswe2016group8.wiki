@@ -69,7 +69,7 @@
 
 ![](http://i.imgur.com/W5qct13.png)
 
-## Sequence Diagram 1
+## Sequence Diagram 4
 **Name:** Create Topic
 
 **Actor:** Teacher
