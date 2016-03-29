@@ -140,4 +140,4 @@
 
 1. The user is now following the topic.
 
-![]()
+![](http://i.imgur.com/KZRHYdE.png)
