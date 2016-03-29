@@ -69,50 +69,76 @@
 
 ![](http://i.imgur.com/W5qct13.png)
 
-## Sequence Diagram 4
-**Name:** Create Topic
-**Actor:** Teacher
-**Goal:** Create a topic.
-**Preconditions:** The user must have been registered and must have a teacher account.
+## Sequence Diagram 4 
+
+**Name:** Create Topic 
+
+**Actor:** Teacher 
+
+**Goal:** Create a topic. 
+
+**Preconditions:** The user must have been registered and must have a teacher account. 
+
 **Steps:**
-1. User opens the profile page or homepage.
-2. User click the "Create a Topic" button.
-3. User is directed to the create topic page.
-4. User enters the inputs for the new topic.
-5. User enters the "Create the Topic" button.
-6. The system checks the validity of the inputs.
-**Post Conditions:**
-1. If all the inputs correct, the topic is created.
-2. If not all inputs are entered, the user receives an error and the system doesn't create a new topic.
+
+1. User opens the profile page or homepage. 
+2. User click the "Create a Topic" button. 
+3. User is directed to the create topic page. 
+4. User enters the inputs for the new topic. 
+5. User enters the "Create the Topic" button. 
+6. The system checks the validity of the inputs. 
+
+**Post Conditions:** 
+
+1. If all the inputs correct, the topic is created. 
+2. If not all inputs are entered, the user receives an error and the system doesn't create a new topic. 
 ![](http://i.imgur.com/PmaMPLQ.png)
+
 ## Sequence Diagram 5
-**Name:** Add Comment
-**Actor:** Registered User
-**Goal:** Add Comment.
-**Preconditions:** The user must have been registered.
-**Steps:**
-1. User opens a topic page and clicks the discussion page.
-2. User chooses "Reply" button on a comment or enters the comment text on the comment box.
-3. If reply button is chosen, the comment text box opens and user enters the comment text.
-4. User clicks "Send Comment" button.
-5. The system creates the comment.
-**Post Conditions:**
-1. If the comment is a reply to another comment, the new comment is displayed under the replied comment.
-2. If the comment is a new comment in the discussion page, the new comment is displayed under other comments.
+
+**Name:** Add Comment 
+
+**Actor:** Registered User 
+
+**Goal:** Add Comment. 
+
+**Preconditions:** The user must have been registered. 
+
+**Steps:** 
+
+1. User opens a topic page and clicks the discussion page. 
+2. User chooses "Reply" button on a comment or enters the comment text on the comment box. 
+3. If reply button is chosen, the comment text box opens and user enters the comment text. 
+4. User clicks "Send Comment" button. 
+5. The system creates the comment. 
+
+**Post Conditions:** 
+
+1. If the comment is a reply to another comment, the new comment is displayed under the replied comment. 
+2. If the comment is a new comment in the discussion page, the new comment is displayed under other comments. 
 ![](http://i.imgur.com/uCkbDRX.png)
-## Sequence Diagram 6
-**Name:** Follow a Topic
-**Actor:** Registered User
-**Goal:** Follow a topic
-**Preconditions:** The user must have been registered.
-**Steps:**
+
+## Sequence Diagram 6 
+
+**Name:** Follow a Topic 
+
+**Actor:** Registered User 
+
+**Goal:** Follow a topic 
+
+**Preconditions:** The user must have been registered. 
+
+**Steps:** 
+
 1. User opens homepage or search page.
 2. User chooses a topic and click "View Topic" button.
 3. User is directed to the topic page and 
 4. If the user is not following the topic yet, user can see "Follow Topic" button.
 5. User clicks "Follow Topic" button.
 6. The system makes the necessary updates.
+
 **Post Conditions:**
+
 1. The user is now following the topic.
 ![](http://i.imgur.com/KZRHYdE.png)
 
