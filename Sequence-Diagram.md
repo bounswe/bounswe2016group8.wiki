@@ -93,3 +93,27 @@
 2. If not all inputs are entered, the user receives an error and the system doesn't create a new topic.
 
 ![](http://i.imgur.com/PmaMPLQ.png)
+
+## Sequence Diagram 5
+**Name:** Add Comment
+
+**Actor:** Registered User
+
+**Goal:** Add Comment.
+
+**Preconditions:** The user must have been registered.
+
+**Steps:**
+
+1. User opens a topic page and clicks the discussion page.
+2. User chooses "Reply" button on a comment or enters the comment text on the comment box.
+3. If reply button is chosen, the comment text box opens and user enters the comment text.
+4. User clicks "Send Comment" button.
+5. The system creates the comment.
+
+**Post Conditions:**
+
+1. If the comment is a reply to another comment, the new comment is displayed under the replied comment.
+2. If the comment is a new comment in the discussion page, the new comment is displayed under other comments.
+
+![]()
