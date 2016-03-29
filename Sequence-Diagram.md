@@ -117,3 +117,27 @@
 2. If the comment is a new comment in the discussion page, the new comment is displayed under other comments.
 
 ![](http://i.imgur.com/uCkbDRX.png)
+
+## Sequence Diagram 6
+**Name:** Follow a Topic
+
+**Actor:** Registered User
+
+**Goal:** Follow a topic
+
+**Preconditions:** The user must have been registered.
+
+**Steps:**
+
+1. User opens homepage or search page.
+2. User chooses a topic and click "View Topic" button.
+3. User is directed to the topic page and 
+4. If the user is not following the topic yet, user can see "Follow Topic" button.
+5. User clicks "Follow Topic" button.
+6. The system makes the necessary updates.
+
+**Post Conditions:**
+
+1. The user is now following the topic.
+
+![]()
