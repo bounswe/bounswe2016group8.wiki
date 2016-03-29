@@ -20,3 +20,27 @@
 1. Guest is now a user of the system.
 
 ![](http://i.imgur.com/ttN4Xkt.png)
+
+
+## Sequence Diagram 2
+
+**Name: Login**
+
+**Actor: Registered Users**
+
+**Goal: Login to the System**
+
+**Preconditions: The user must have been registered.**
+
+**Steps:**
+
+1. User opens the website and clicks "Login" button.
+2. User enters his username or email and password.
+3. The system checks the validity of the inputs.
+
+**Post Conditions:**
+
+1. If the user's inputs are valid, the user is directed to the homepage.
+2. If the user's inputs are not valid, the user receives an error message, and stays on the login page.
+
+![]()
