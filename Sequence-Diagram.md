@@ -68,3 +68,27 @@
 2. If no topic is found, the user receives an error message.
 
 ![](http://i.imgur.com/W5qct13.png)
+
+**Name:** Create Topic
+
+**Actor:** Teacher
+
+**Goal:** Create a topic.
+
+**Preconditions:** The user must have been registered and must have a teacher account.
+
+**Steps:**
+
+1. User opens the profile page or homepage.
+2. User click the "Create a Topic" button.
+3. User is directed to the create topic page.
+4. User enters the inputs for the new topic.
+5. User enters the "Create the Topic" button.
+6. The system checks the validity of the inputs.
+
+**Post Conditions:**
+
+1. If all the inputs correct, the topic is created.
+2. If not all inputs are entered, the user receives an error and the system doesn't create a new topic.
+
+![]()
