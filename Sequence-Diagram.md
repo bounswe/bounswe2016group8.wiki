@@ -142,3 +142,28 @@
 1. The user is now following the topic.
 ![](http://i.imgur.com/KZRHYdE.png)
 
+## Sequence Diagram 7 
+
+**Name:** Add a New Tag 
+
+**Actor:** Teacher 
+
+**Goal:** Add a New Tag to Topic 
+
+**Preconditions:** The user must be a Teacher. 
+
+**Steps:** 
+
+1. Teacher opens profile page.
+2. Teacher chooses a topic created by him.
+3. Teacher is directed to the topic page 
+4. Teacher clicks "Add Tag" button.
+5. Add New Tag Window will be open.
+6. Teacher writes the New Tag and clicks "Add" button.
+7. The system checks whether the Tag is used before.
+
+**Post Conditions:**
+
+1. If the New Tag is used before an error window will be shown to User.
+2. If the New Tag is not used before the tag will be added and a window will be shown about success.
+![](https://github.com/ahmetenes/myRepforImage/blob/master/Basic%20Sequence%20Diagram%20-%20New%20Page%20(1).png)
