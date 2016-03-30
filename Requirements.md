@@ -30,7 +30,6 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.1.3** Users shall be able to reset their password if necessary.   
     * **1.1.4** Users shall be able to set a profile photo. 
     * **1.1.5** Users shall be able to choose to have a teacher account, if not chosen their account type will be student type.
- %%%   * **1.1.6** Users shall have a profile page where basic information and activity are written.
     * **1.1.6** Users shall be able to deactivate their account.
     * **1.1.7** Users shall lose their teacher account if they receive reports from other users.
  %%%security   * **1.1.8** The system shall protect profile information of users.
@@ -54,45 +53,40 @@ Since semantic tagging - possibly file system - will be used, a person may searc
        * **1.2.2.4** Teachers shall be able to create topics from their profile pages.    
 
   * **1.3   Topics**
-    * **1.3.1 Searching**
-       * **1.3.1.1** Users shall be able to search topics by tags, topic's name, teacher's name and keywords.
-       * **1.3.1.2** Users shall be able to filter searched Topics.
-          * **1.3.1.2.1** Users shall be able to filter by Teacher.
-          * **1.3.1.2.2** Users shall be able to filter within a time duration.
-          * **1.3.1.2.3** Users shall be able to filter by Rating.
-    * **1.3.2 Discussion Page**
-      * **1.3.2.1** Each created topic shall have a discussion page.
-      * **1.3.2.2** Students and teachers shall be able to add comments on discussion page of topics. 
-          * **1.3.2.2.1** Students shall follow the topic to able to add comments on that topic's discussion page.
-          * **1.3.2.2.2** Comments can contain a question or a statement. 
-      * **1.3.2.3** Students and teachers shall be able to answer the comment.
-          * **1.3.2.3.1** Students shall follow the topic to able to answer comments on that topic's discussion page.
-      * **1.3.2.4** Users shall be able to rate comments.
-          * **1.3.2.4.1** Top scored comments shall be placed at the top of other comments.
-    * **1.3.3 Glossary Page**
-      * **1.3.3.1** Each created topic should have a glossary page if the teacher of the topic created one.
-      * **1.3.3.2** Teachers shall be able to edit a Glossary Pages of their topics.
-      * **1.3.3.3** Teachers shall be able to link the words in the lecture with Glossary Pages.
-         * **1.3.3.3.1** Users should see a hover-box of the word in the Glossary Page.
-    * **1.3.4 Reference Page**
-      * **1.3.4.1** Each created topic should have a reference page if the teacher of the topic created one.
-      * **1.3.4.2** Teachers can collect all the references in the reference page.
-      * **1.3.4.3** Teachers shall be able to add extra references if they want.
+    * **1.3.1 Discussion Page**
+      * **1.3.1.1** Each created topic shall have a discussion page.
+      * **1.3.1.2** Students and teachers shall be able to add comments on discussion page of topics. 
+          * **1.3.1.2.1** Students shall follow the topic to able to add comments on that topic's discussion page.
+          * **1.3.1.2.2** Comments can contain a question or a statement. 
+      * **1.3.1.3** Students and teachers shall be able to answer the comment.
+          * **1.3.1.3.1** Students shall follow the topic to able to answer comments on that topic's discussion page.
+      * **1.3.1.4** Users shall be able to rate comments.
+          * **1.3.1.4.1** Top scored comments shall be placed at the top of other comments.
+    * **1.3.2 Glossary Page**
+      * **1.3.2.1** Each created topic should have a glossary page if the teacher of the topic created one.
+      * **1.3.2.2** Teachers shall be able to edit a Glossary Pages of their topics.
+      * **1.3.2.3** Teachers shall be able to link the words in the lecture with Glossary Pages.
+         * **1.3.2.3.1** Users should see a hover-box of the word in the Glossary Page.
+    * **1.3.3 Reference Page**
+      * **1.3.3.1** Each created topic should have a reference page if the teacher of the topic created one.
+      * **1.3.3.2** Teachers can collect all the references in the reference page.
+      * **1.3.3.3** Teachers shall be able to add extra references if they want.
 
-  * **1.4   Connection & Feedback**
-    * **1.4.1** Users shall receive the notifications through email and see on their profile page.  
-    * **1.4.2** Users shall be able to follow teachers.
-      * **1.4.2.1** When a teacher opens a new topic, his/her followers shall receive notification.
-      * **1.4.2.2** Users shall be able to unfollow teachers.
-    * **1.4.3** When a new content is added to a topic page, users shall receive notification if they are following this topic.
-    * **1.4.4** When the test results of a topic are announced, users shall receive notification, if they took the test. 
+  * **1.4   Connection & Following**
+    * **1.4.1** Users shall see the notifications on their profile pages. 
+    * **1.4.2** Teachers shall receive notifications whenever their topics are being followed. 
+    * **1.4.3** When the test results of a topic are announced, users shall receive notification, if they took the test.     
+    * **1.4.4** Users shall be able to follow teachers.
+      * **1.4.4.1** When a teacher opens a new topic, his/her followers shall receive notification.
+      * **1.4.4.2** Users shall be able to unfollow teachers.
+    * **1.4.5** When a new content is added to a topic page, users shall receive notification if they are following this topic.
 
   * **1.5   Searching & Tagging**
     * **1.5.1** Searching and tagging system shall provide semantic tagging.
     * **1.5.2** Users shall be able to search the topics according to their name, tags, and teachers.
     * **1.5.3** Users shall be able to filter the topics according to their name, tags, teachers, and ratings.
     * **1.5.4** Only the teacher of a topic shall add a tag to his/her topic. 
-    * **1.5.5** Teachers shall be able to add or delete the tags they assign on the topics that they create.
+    * **1.5.5** Teachers shall be able to add or delete the tags they created.
     * **1.5.6** Each topic shall hold limited number of tags.
     * **1.5.7** Users should be able to report the irrelevant tags to the system. 
 
