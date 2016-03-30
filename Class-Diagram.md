@@ -1,1 +1,1 @@
-![Our class diagram.](http://i.imgur.com/OEOL3Ib.png)
+![Our class diagram.](http://i.imgur.com/oUsJMDX.png)
