@@ -88,19 +88,15 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.5.6** Each topic shall hold limited number of tags.
     * **1.5.7** Users should be able to report the irrelevant tags to the system. 
 
-  * **1.6   Recommendation**
+  * **1.6 Recommendation**
     * **1.6.1**	When users search, related materials shall be recommended by the system.
-       * **1.6.1.1** The system shall record users' history search.
-       * **1.6.1.2** The system shall notify related teachers when some certain topic is searched more than 1000 times. 
+       * **1.6.1.1** The system shall record users' history search. 
     * **1.6.2**	Users shall be able to filter recommendations.
        * **1.6.2.1** Users shall have recommendation settings.
-       * **1.6.2.2** Users shall be notified when their recommendation settings are changed by the system.
+       * **1.6.2.2** The system shall notify users when their recommendation settings are changed by the system.
     * **1.6.3** Teachers shall be able to recommend materials anonymously to their students.
        * **1.6.3.1** Teachers shall be able to see their follower's history.
-       * **1.6.3.2** Teachers shall be able to notified when their topics are searched.
-          * **1.6.3.2.1** Teachers shall be able to see how many times each of their topics is searched.
-       * **1.6.3.3** Teachers shall be able to see what topics that students are following.
-    * **1.6.4** Students shall be able to restrict recommendations to their teachers.
+    * **1.6.4** Students shall be able to restrict recommendations from their teachers.
 
   * **1.7 Home Page**
     * **1.7.1**	Home page should have two sidebars; the left as Categories and the Right as Trending Topics.
@@ -137,8 +133,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **2.2.2** Users shall be able to make their profiles invisible to others.
     * **2.2.3** The system shall protect profile information of users.
   * **2.3 Usability**
-    * **2.3.1** Help and ask option shall be done.
-    * **2.3.2** Students shall be able to chat online with instructors.
+    * **2.3.1** The system shall have help and ask options.
   * **2.4 Language**
     * **2.3.1** The Language of the system should be English.
-    * **2.3.2** The Characters Used should be English characters.
+    * **2.3.2** The Characters used should be English characters.
