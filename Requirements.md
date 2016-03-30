@@ -25,33 +25,31 @@ Since semantic tagging - possibly file system - will be used, a person may searc
 
 * **1.Functional Requirements**
   * **1.1   Sign Up & Account Management**
-    * **1.1.1** Guests shall register/log in with an e-mail & password, or with their Facebook account.
-    * **1.1.2** Users shall reset their password if necessary.   
-    * **1.1.3** Users shall set a profile photo. 
-    * **1.1.5** Users shall choose a user type(student or teacher).
-    * **1.1.6** Users shall have a profile page where basic information and activity are written.
-    * **1.1.7** Users shall deactivate their account.
-    * **1.1.8** The system shall protect profile information of users.
+    * **1.1.1** Guests shall register with a unique email, username and a password to the system.
+    * **1.1.2** Guests shall login to the system with their registered email address and chosen password.
+    * **1.1.3** Users shall be able to reset their password if necessary.   
+    * **1.1.4** Users shall be able to set a profile photo. 
+    * **1.1.5** Users shall be able to choose to have a teacher account, if not chosen their account type will be student type.
+ %%%   * **1.1.6** Users shall have a profile page where basic information and activity are written.
+    * **1.1.6** Users shall be able to deactivate their account.
+    * **1.1.7** Users shall lose their teacher account if they receive reports from other users.
+ %%%security   * **1.1.8** The system shall protect profile information of users.
 
 
   * **1.2   User Profile Pages**
-    * **1.2.1** Users shall choose ‘student’ user type to explore the inventory.
+    * **1.2.1** Users shall have a ‘student’ user type if they don't choose to have a teacher account.
        * **1.2.1.1** Students shall see their followed topics on their profile pages. 
-       * **1.2.1.2** Students shall follow topics. 
-          * **1.2.1.2.1** The system shall notify teacher whose content is being followed. 
-       * **1.2.1.3** Students shall take exams on their topics if the teacher created one.
+       * **1.2.1.2** Students shall be able to follow topics. 
+       * **1.2.1.3** Students shall be able to take exams on their followed topics if the teacher created one.
           * **1.2.1.3.1** The system shall change the user’s progress on that topic.
-          * **1.2.1.3.2** Students shall take the same exam more than once. 
+          * **1.2.1.3.2** Students shall be able to take the same exam more than once. 
              * **1.2.1.3.2.1** The system shall accept the results of last attempt. 
-       * **1.2.1.4** Students shall rate topics.
-          * **1.2.1.4.1** The system shall sort topics in order by rating.
-       * **1.2.1.5** Students shall see the notifications on their profile page.
-          * **1.2.1.5.1** The system shall inform when followed content is updated.
-       * **1.2.1.6** Students shall see their activities on their profile page.
-       * **1.2.1.7** Students shall explore other profile pages or topics from search bar.
-    * **1.2.2** Users shall choose ‘teacher’ user type to create inventory.
-       * **1.2.2.1** Teachers shall have a rating based on the evaluations from other users. 
-       * **1.2.2.2** Teachers shall create topics and exams on their topics.
+       * **1.2.1.4** Students shall see the notifications on their profile pages.
+       * **1.2.1.5** Students shall see their activities on their profile pages.
+       * **1.2.1.6** Students shall see a search bar on the top of their profile pages.
+    * **1.2.2** Users shall choose ‘teacher’ user type to be able to create topics.
+       * **1.2.2.1** Teachers shall have all the properties of student user types. 
+       * **1.2.2.2** Teachers shall have all the features on student type profile pages.
           * **1.2.2.2.1** The system shall require tags for created content.
        * **1.2.2.3** Teachers shall see followers list and rating of contents they created. 
        * **1.2.2.4** Teachers shall search other topics & questions.
