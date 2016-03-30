@@ -49,37 +49,35 @@ Since semantic tagging - possibly file system - will be used, a person may searc
        * **1.2.1.6** Students shall see a search bar on the top of their profile pages.
     * **1.2.2** Users shall choose ‘teacher’ user type to be able to create topics.
        * **1.2.2.1** Teachers shall have all the properties of student user types. 
-       * **1.2.2.2** Teachers shall have all the features on student type profile pages.
-          * **1.2.2.2.1** The system shall require tags for created content.
-       * **1.2.2.3** Teachers shall see followers list and rating of contents they created. 
-       * **1.2.2.4** Teachers shall search other topics & questions.
-       * **1.2.2.5** Teachers shall have all the properties of student type in the system.     
+       * **1.2.2.2** Teachers shall have all the features of a student type profile page on their profile pages.
+       * **1.2.2.3** Teachers shall see followers list and rating of topicsthey created. 
+       * **1.2.2.4** Teachers shall be able to create topics from their profile pages.    
 
   * **1.3   Topics**
     * **1.3.1 Searching**
-       * **1.3.1.1** Users shall be able to search topics by tags or topic's name.
+       * **1.3.1.1** Users shall be able to search topics by tags, topic's name, teacher's name and keywords.
        * **1.3.1.2** Users shall be able to filter searched Topics.
           * **1.3.1.2.1** Users shall be able to filter by Teacher.
           * **1.3.1.2.2** Users shall be able to filter within a time duration.
           * **1.3.1.2.3** Users shall be able to filter by Rating.
-    * **1.3.2 Discussion**
-      * **1.3.2.1** Students shall be able to ask questions about topics. 
-      * **1.3.2.2** Teachers shall be able to answer the questions.
-      * **1.3.2.3** Users shall be able to rate questions.
-          * **1.3.2.3.1** Top scored questions should be placed at the Sidebar.
-    * **1.3.3 Glossary**
-      * **1.3.3.1** Teacher shall be able to edit a Glossary Page of the topic.
-      * **1.3.3.2** Teacher shall be able to link the words in the lecture with Glossary Page.
-         * **1.3.3.2.1** Users should see a hover-box from Glossary.
-    * **1.3.4 Reference**
-      * **1.3.4.1** References from teachers should collected together in a page
-      * **1.3.4.2** Teacher shall be able to add some extra content about the topic to the page
-    * **1.3.5 Ratings**
-      * **1.3.5.1** Users shall be able rate the topics they are following.
-        * **1.3.5.1.1** Users shall rate a topic once.
-      * **1.3.5.2** If the users follow a topic, they shall be able to rate its teacher.
-        * **1.3.5.1.1** Users shall rate an instructor once.
-      * **1.3.5.3** Users shall be able to change their previous rate on a topic or an teacher.
+    * **1.3.2 Discussion Page**
+      * **1.3.2.1** Each created topic shall have a discussion page.
+      * **1.3.2.2** Students and teachers shall be able to add comments on discussion page of topics. 
+          * **1.3.2.2.1** Students shall follow the topic to able to add comments on that topic's discussion page.
+          * **1.3.2.2.2** Comments can contain a question or a statement. 
+      * **1.3.2.3** Students and teachers shall be able to answer the comment.
+          * **1.3.2.3.1** Students shall follow the topic to able to answer comments on that topic's discussion page.
+      * **1.3.2.4** Users shall be able to rate comments.
+          * **1.3.2.4.1** Top scored comments shall be placed at the top of other comments.
+    * **1.3.3 Glossary Page**
+      * **1.3.3.1** Each created topic should have a glossary page if the teacher of the topic created one.
+      * **1.3.3.2** Teachers shall be able to edit a Glossary Pages of their topics.
+      * **1.3.3.3** Teachers shall be able to link the words in the lecture with Glossary Pages.
+         * **1.3.3.3.1** Users should see a hover-box of the word in the Glossary Page.
+    * **1.3.4 Reference Page**
+      * **1.3.4.1** Each created topic should have a reference page if the teacher of the topic created one.
+      * **1.3.4.2** Teachers can collect all the references in the reference page.
+      * **1.3.4.3** Teachers shall be able to add extra references if they want.
 
   * **1.4   Connection & Feedback**
     * **1.4.1** Users shall receive the notifications through email and see on their profile page.  
@@ -130,6 +128,13 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.7.5**  Home page should have contact information section.
     * **1.7.6**  Home page should have social links section.
       * **1.7.6.1** Users shall be able to reach social pages of the site by clicking on.
+
+  * **1.3.5 Ratings**
+    * **1.3.5.1** Users shall be able rate the topics they are following.
+      * **1.3.5.1.1** Users shall rate a topic once.
+    * **1.3.5.2** If the users follow a topic, they shall be able to rate its teacher.
+      * **1.3.5.1.1** Users shall rate an instructor once.
+    * **1.3.5.3** Users shall be able to change their previous rate on a topic or an teacher.
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
