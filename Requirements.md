@@ -106,20 +106,20 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.7.1**	Home page should have two sidebars; the left as Categories and the Right as Trending Topics.
       * **1.7.1.1**  Categories Section should include general Tags of the Topics.
         * **1.7.1.1.1** Users shall be able to see a list of Topics of that category by clicking on.
-      * **1.7.1.2**  Trending topics sidebar should consist of the top 5 or 10 topics.
-        * **1.7.1.2.1** The sidebar should be divided into some parts
-          * **1.7.1.2.1.1** Users should be able to see general hot topics
-          * **1.7.1.2.1.2** Users should be able to see hot topics about a category.
-          * **1.7.1.2.1.3** Users should be able to reach the topics page by clicking on.      
+        * **1.7.1.1.2** Users should be able to see random topics of each categories.
+        * **1.7.1.1.3** Each grouped categories include 10 different topics.
+      * **1.7.1.2**  Trending topics sidebar should consist of the most recently rated 10 topics.
+        * **1.7.1.2.1** The sidebar should be divided into some parts.
+          * **1.7.1.2.1.1** Users should be able to see general hot topics.
+          * **1.7.1.2.1.2** Users should be able to see hot topics of a category.
+      * **1.7.1.3** Users should be able to open the topic's page by clicking on.      
     * **1.7.2**  Home page should have a searching text box and a search button.
       * **1.7.2.1** Search button should send the User to topics search page.
       * **1.7.2.2** Users shall be able to see recommended words after 3 characters.
-    * **1.7.3**  Users should be able to see random topics with images but grouped by categories in the Home page.
-      * **1.7.2.2** Each grouped categories include 5 or 10 different topics.
-    * **1.7.4**  Home page should have a button for users to reach their profile page.
-    * **1.7.5**  Home page should have contact information section.
-    * **1.7.6**  Home page should have social links section.
-      * **1.7.6.1** Users shall be able to reach social pages of the site by clicking on.
+    * **1.7.3**  Home page should have a button for users to reach their profile page.
+    * **1.7.4**  Home page should have contact information section.
+    * **1.7.5**  Home page should have social links section.
+      * **1.7.5.1** Users shall be able to reach social pages of the site by clicking on.
 
   * **1.8 Ratings**
     * **1.8.1** Users shall be able rate the topics they are following.
