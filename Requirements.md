@@ -32,8 +32,6 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.1.5** Users shall be able to choose to have a teacher account, if not chosen their account type will be student type.
     * **1.1.6** Users shall be able to deactivate their account.
     * **1.1.7** Users shall lose their teacher account if they receive reports from other users.
- %%%security   * **1.1.8** The system shall protect profile information of users.
-
 
   * **1.2   User Profile Pages**
     * **1.2.1** Users shall have a ‘student’ user type if they don't choose to have a teacher account.
@@ -123,24 +121,24 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.7.6**  Home page should have social links section.
       * **1.7.6.1** Users shall be able to reach social pages of the site by clicking on.
 
-  * **1.3.5 Ratings**
-    * **1.3.5.1** Users shall be able rate the topics they are following.
-      * **1.3.5.1.1** Users shall rate a topic once.
-    * **1.3.5.2** If the users follow a topic, they shall be able to rate its teacher.
-      * **1.3.5.1.1** Users shall rate an instructor once.
-    * **1.3.5.3** Users shall be able to change their previous rate on a topic or an teacher.
+  * **1.8 Ratings**
+    * **1.8.1** Users shall be able rate the topics they are following.
+      * **1.8.1.1** Users shall rate a topic once.
+    * **1.8.2** If the users follow a topic, they shall be able to rate its teacher.
+      * **1.8.2.1** Users shall rate a teacher once.
+    * **1.8.3** Users shall be able to change their previous rate on a topic or an teacher.
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
-    * **2.1.1** Multiple language options shall be available.
-    * **2.1.2** Search history up to a month shall be available.
-    * **2.1.3** Mobile and web version shall be available.
+    * **2.1.1** Search history up to a month shall be available.
+    * **2.1.2** Mobile and web version shall be available.
   * **2.2 Security and Reliability**
     * **2.2.1** Users shall be able to set their privacy settings.
-    * **2.2.2** Users shall be able to make their profiles invisible by others.
+    * **2.2.2** Users shall be able to make their profiles invisible to others.
+    * **2.2.3** The system shall protect profile information of users.
   * **2.3 Usability**
     * **2.3.1** Help and ask option shall be done.
     * **2.3.2** Students shall be able to chat online with instructors.
   * **2.4 Language**
-    * **2.3.1** The Common Language should be English
-    * **2.3.2** The Characters Used should be English characters
+    * **2.3.1** The Language of the system should be English.
+    * **2.3.2** The Characters Used should be English characters.
