@@ -138,7 +138,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **2.1.2** Mobile version shall be available.
        * **2.1.2.1** Mobile version shall be available on Android Kitkat and newer versions
     * **2.1.3** Web version shall be available.
-       * **2.1.3.1** Web version shall be available on Chrome Web Browser
+       * **2.1.3.1** Web version shall be available on HTML Based Web Browser
   * **2.2 Security and Reliability**
     * **2.2.1** Users shall be able to set their privacy settings.
     * **2.2.2** Users shall be able to make their profiles invisible to others.
