@@ -77,7 +77,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
       * **1.3.5.1** The Page shall consist of the all contents about topic added by teacher except references, glossary, and comments.
          * **1.3.5.1.1** The teacher shall be able to add text about content in English
          * **1.3.5.1.2** The teacher shall be able to add images about content in .png format
-         * **1.3.5.1.2** The teacher shall be able to add graphs, tables only in image format.
+         * **1.3.5.1.3** The teacher shall be able to add graphs, tables only in image format.
    * **1.4   Connection & Following**
      * **1.4.1** Users shall see the notifications on their profile pages. 
      * **1.4.2** Teachers shall receive notifications whenever their topics are being followed. 
@@ -136,9 +136,9 @@ Since semantic tagging - possibly file system - will be used, a person may searc
   * **2.1 Availability**
     * **2.1.1** Search history up to a month shall be available.
     * **2.1.2** Mobile version shall be available.
-       * **2.1.2** Mobile version shall be available on Android Kitkat and newer versions
+       * **2.1.2.1** Mobile version shall be available on Android Kitkat and newer versions
     * **2.1.3** Web version shall be available.
-       * **2.1.2** Web version shall be available on Chrome Web Browser
+       * **2.1.3.1** Web version shall be available on Chrome Web Browser
   * **2.2 Security and Reliability**
     * **2.2.1** Users shall be able to set their privacy settings.
     * **2.2.2** Users shall be able to make their profiles invisible to others.
