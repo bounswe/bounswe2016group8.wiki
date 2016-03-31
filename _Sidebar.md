@@ -42,5 +42,6 @@
   * [Meeting 5 on 15.03.2016](Meeting5)
   * [Meeting 6 on 21.03.2016](Meeting6)
   * [Meeting 7 on 28.03.2016](Meeting7)
+
 # Customer Meetings: #
   * [Meeting 1 on 25.03.2016](Customer Meeting 1 on 25.03.2016)
