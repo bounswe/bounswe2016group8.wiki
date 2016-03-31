@@ -35,22 +35,19 @@ Since semantic tagging - possibly file system - will be used, a person may searc
 
   * **1.2   User Profile Pages**
     * **1.2.1** Users shall have a ‘student’ user type if they don't choose to have a teacher account.
-       * **1.2.1.1** Students shall see their followed topics on their profile pages. 
-       * **1.2.1.2** Students shall be able to follow topics. 
-       * **1.2.1.3** Students shall be able to take exams on their followed topics if the teacher created one.
-          * **1.2.1.3.1** The system shall change the user’s progress on that topic.
-          * **1.2.1.3.2** Students shall be able to take the same exam more than once. 
-             * **1.2.1.3.2.1** The system shall accept the results of last attempt. 
-       * **1.2.1.4** Students shall see the notifications on their profile pages.
-       * **1.2.1.5** Students shall see their activities on their profile pages.
-       * **1.2.1.6** Students shall see a search bar on the top of their profile pages.
+       * **1.2.1.1** Students shall see their followed topics on their profile pages.       
+       * **1.2.1.2** Students shall be able to see last exam results if they take. 
+       * **1.2.1.3** Students shall see the notifications on their profile pages.
+       * **1.2.1.4** Students shall see their activities on their profile pages.
+       * **1.2.1.5** Students shall see a search bar on the top of their profile pages.
     * **1.2.2** Users shall choose ‘teacher’ user type to be able to create topics.
        * **1.2.2.1** Teachers shall have all the properties of student user types. 
        * **1.2.2.2** Teachers shall have all the features of a student type profile page on their profile pages.
-       * **1.2.2.3** Teachers shall see followers list and rating of topicsthey created. 
+       * **1.2.2.3** Teachers shall see followers list and rating of topics they created. 
        * **1.2.2.4** Teachers shall be able to create topics from their profile pages.    
 
   * **1.3   Topics**
+
     * **1.3.1 Discussion Page**
       * **1.3.1.1** Each created topic shall have a discussion page.
       * **1.3.1.2** Students and teachers shall be able to add comments on discussion page of topics. 
@@ -69,14 +66,25 @@ Since semantic tagging - possibly file system - will be used, a person may searc
       * **1.3.3.1** Each created topic should have a reference page if the teacher of the topic created one.
       * **1.3.3.2** Teachers can collect all the references in the reference page.
       * **1.3.3.3** Teachers shall be able to add extra references if they want.
-
-  * **1.4   Connection & Following**
-    * **1.4.1** Users shall see the notifications on their profile pages. 
-    * **1.4.2** Teachers shall receive notifications whenever their topics are being followed. 
-    * **1.4.3** When the test results of a topic are announced, users shall receive notification, if they took the test.     
-    * **1.4.4** Users shall be able to follow teachers.
-      * **1.4.4.1** When a teacher opens a new topic, his/her followers shall receive notification.
-      * **1.4.4.2** Users shall be able to unfollow teachers.
+    * **1.3.4 Exam Page**
+      * **1.3.4.1** Teachers shall be able to create questions about topic
+         * **1.3.4.1.1** The questions shall be multiple choice or fill in the blanks style
+      * **1.3.4.2** Students shall be able to take created exams
+         * **1.3.4.2.1** Students shall be able to take the same exam more than once.         
+         * **1.3.4.2.2** Students shall be able to see the results after finishing the exam.
+         * **1.3.4.2.3** The results of last attempt shall send to their profile.
+    * **1.3.5 Topics Main Page**
+      * **1.3.5.1** The Page shall consist of the all contents about topic added by teacher except references, glossary, and comments.
+         * **1.3.5.1.1** The teacher shall be able to add text about content in English
+         * **1.3.5.1.2** The teacher shall be able to add images about content in .png format
+         * **1.3.5.1.2** The teacher shall be able to add graphs, tables only in image format.
+   * **1.4   Connection & Following**
+     * **1.4.1** Users shall see the notifications on their profile pages. 
+     * **1.4.2** Teachers shall receive notifications whenever their topics are being followed. 
+     * **1.4.3** When the test results of a topic are announced, users shall receive notification, if they took the test.     
+     * **1.4.4** Users shall be able to follow teachers.
+       * **1.4.4.1** When a teacher opens a new topic, his/her followers shall receive notification.
+       * **1.4.4.2** Users shall be able to unfollow teachers.
     * **1.4.5** When a new content is added to a topic page, users shall receive notification if they are following this topic.
 
   * **1.5   Searching & Tagging**
@@ -127,7 +135,10 @@ Since semantic tagging - possibly file system - will be used, a person may searc
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
     * **2.1.1** Search history up to a month shall be available.
-    * **2.1.2** Mobile and web version shall be available.
+    * **2.1.2** Mobile version shall be available.
+       * **2.1.2** Mobile version shall be available on Android Kitkat and newer versions
+    * **2.1.3** Web version shall be available.
+       * **2.1.2** Web version shall be available on Chrome Web Browser
   * **2.2 Security and Reliability**
     * **2.2.1** Users shall be able to set their privacy settings.
     * **2.2.2** Users shall be able to make their profiles invisible to others.
