@@ -43,7 +43,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
     * **1.2.2** Users shall choose ‘teacher’ user type to be able to create topics.
        * **1.2.2.1** Teachers shall have all the properties of student user types. 
        * **1.2.2.2** Teachers shall have all the features of a student type profile page on their profile pages.
-       * **1.2.2.4** Teachers shall be able to create topics from their profile pages.    
+       * **1.2.2.3** Teachers shall be able to create topics from their profile pages.    
 
   * **1.3   Topics**
 
