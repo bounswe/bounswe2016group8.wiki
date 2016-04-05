@@ -23,6 +23,7 @@
   * [Class Diagram](Class Diagram)
   * [Activity Diagram](Activity Diagram)
   * [Sequence Diagram](Sequence Diagram)
+  * [Mockups](Mockups)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
