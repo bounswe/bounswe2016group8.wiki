@@ -12,6 +12,7 @@
   * [Class Diagram](Class Diagram)
   * [Activity Diagram](Activity Diagram)
   * [Sequence Diagram](Sequence Diagram)
+  * [Mockups](Mockups)
 
 # Team Members: #
 
