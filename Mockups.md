@@ -34,7 +34,7 @@
 ![](http://i.imgur.com/Lcxc73Q.png)
 
 ### Homepage & Explore Page
-![](http://i.imgur.com/zc26UY9.jpg)
+![](http://i.imgur.com/eFLebKz.jpg)
 
 ### Search Page
-![](http://i.imgur.com/FdqyLwe.png)
+![](http://i.imgur.com/e41tlgZ.png)
