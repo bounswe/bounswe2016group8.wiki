@@ -13,6 +13,7 @@
   * [Activity Diagram](Activity Diagram)
   * [Sequence Diagram](Sequence Diagram)
   * [Mockups](Mockups)
+  * [Peer Reviews](Peer Reviews)
 
 # Team Members: #
 
