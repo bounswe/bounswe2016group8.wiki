@@ -1,4 +1,4 @@
 # Peer reviews for Group 6 #
 
-  * [https://github.com/bounswe/bounswe2016group8/issues/24](Ozan)
+  * Ozan Kepenek(https://github.com/bounswe/bounswe2016group8/issues/24)
   * [Sait Talha Nişancı](Sait Talha)
