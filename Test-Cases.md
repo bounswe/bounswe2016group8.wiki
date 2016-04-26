@@ -26,4 +26,4 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 2 | Enter an e-mail address | seyma.ertem@gmail.com | 'e-mail' isn't used before. | | |
 3 | Enter a password | Seyma123456 | | | |
 4 | Reenter the password | Seyma123456 | | | |
-5 | Click “Sign Up” button | Seyma123456 | If the username is unique, the password is entered and two entered password match, the email is valid and not used for another account, then the homepage is loaded. | | |
+5 | Click “Sign Up” button | | If the username is unique, the password is entered and two entered password match, the email is valid and not used for another account, then the homepage is loaded. | | |
