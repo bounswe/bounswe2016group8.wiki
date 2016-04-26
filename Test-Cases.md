@@ -93,3 +93,62 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 **Pre-condition:** User must be logged in.
 
 **Dependencies:** N/A
+
+## Test Case ID: TC5
+
+**Test Priority:** Low
+
+**Module Name:** Reporting
+
+**Test Title:** Reporting a user who uploaded an inappropriate content
+
+**Description:** A user shall be able to report the user with declaring the content.
+
+**Test Designed By:** Ozan Kepenek
+
+**Test Design Date:** 26.04.2016 
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+**Pre-condition:** User must access the content 
+
+**Dependencies:** A registered & logged in user, an active offensive content
+
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+1 | Click "Report" button | ContentPageURL, Report Button | Direction to Reporting Page | Direction to Reporting Page| PASS | |
+2 | Fill the "Report Reason" text area | text_reason="This content includes violence." | Empty two text areas for reason and URL | | |
+3 | Enter the link of the content | text_reporturl=ContentPageURL | | | |
+4 | Click send button | | If the URL is valid and reason area is filled, reporting is successfull | Direction to the "Thank you" page. | PASS |
+
+
+## Test Case ID: TC6
+
+**Test Priority:** Moderate
+
+**Module Name:** Unfollow 
+
+**Test Title:** Unfollow a user 
+
+**Description:** A user shall be able to unfollow a user who is being followed.
+
+**Test Designed By:** Ozan Kepenek
+
+**Test Design Date:** 26.04.2016 
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+**Pre-condition:** User must have followed the user before 
+
+**Dependencies:** A registered & logged in user, a followed user
+
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+1 | User navigates his profile page and clicks "Following" button | ProfilePageURL, Following Button | Direction to Following List Page | Direction to Following List Page | PASS | |
+2 | User clicks on the followed user's name | FollowingListURL | Names in the list shall be clickable | Name is not clicked and unfollow button is not visible. | FAIL | |
+3 | User clicks on the followed user's name | FollowingListURL | Names in the list shall be clickable | Unfollow button is appeared. | PASS | |
+4 | User clicks "Unfollow" button | FollowedUserID | If unfollow is successfull, Unfollow button is changed to "Follow button" | "Follow" button is visible, user is excluded from following list. | PASS | |
