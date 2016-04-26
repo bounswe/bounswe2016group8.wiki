@@ -1,6 +1,6 @@
 ## Test Case ID: TC1
 
-**Test Priority:** Moderate
+**Test Priority:** High
 
 **Module Name:** Registration
 
@@ -30,7 +30,7 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 
 ## Test Case ID: TC2
 
-**Test Priority:** Moderate
+**Test Priority:** High
 
 **Module Name:** Login
 
@@ -72,3 +72,24 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 
 **Dependencies:** N/A
 
+## Test Case ID: TC4
+
+**Test Priority:** High
+
+**Module Name:** Search
+
+**Test Title:** Searching a topic. 
+
+**Description:** A user, weather a student or a teacher, shall be able to search topics. 
+
+**Test Designed By:** N.Şeyma Ertem
+
+**Test Design Date:** 20.04.2016 
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+**Pre-condition:** User must be logged in.
+
+**Dependencies:** N/A
