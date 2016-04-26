@@ -13,6 +13,8 @@
   * [Sequence Diagram](Sequence Diagram)
   * [Mockups](Mockups)
   * [Peer Reviews](Peer Reviews)
+  * [Test Cases](Test Cases)
+  * [Web Application](Web Application)
 
 
 # Team Members: #
