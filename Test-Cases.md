@@ -19,3 +19,4 @@
 **Pre-condition:** N/A 
 
 **Dependencies:** A valid email address, a unique username, a valid password
+
