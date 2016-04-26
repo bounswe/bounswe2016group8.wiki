@@ -20,3 +20,6 @@
 
 **Dependencies:** A valid email address, a unique username, a valid password
 
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+
