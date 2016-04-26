@@ -27,3 +27,25 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 3 | Enter a password | Seyma123456 | | | |
 4 | Reenter the password | Seyma123456 | | | |
 5 | Click “Sign Up” button | | If the username is unique, the password is entered and two entered password match, the email is valid and not used for another account, then the homepage is loaded. | | |
+
+## Test Case ID: TC2
+
+**Test Priority:** Moderate
+
+**Module Name:** Login
+
+**Test Title:** Login with Email or Username and Password
+
+**Description:** A user shall be able to login to the system via using his/her email or username with a related password.
+
+**Test Designed By:** N.Şeyma Ertem
+
+**Test Design Date:** 20.04.2016 
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+**Pre-condition:** N/A 
+
+**Dependencies:** A registered email address or a unique username with a matching password
