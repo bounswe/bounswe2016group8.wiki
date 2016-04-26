@@ -24,6 +24,8 @@
   * [Activity Diagram](Activity Diagram)
   * [Sequence Diagram](Sequence Diagram)
   * [Mockups](Mockups)
+  * [Test Cases](Test Cases)
+  * [Web Application](Web Application)
 
 # Documentation: #
   * [Teamwork and Communication](Teamwork and Communication)
