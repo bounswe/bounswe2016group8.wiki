@@ -22,4 +22,4 @@
 
 Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
-
+1 | Enter a Username | seymaertem | | | |
