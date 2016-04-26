@@ -49,3 +49,26 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 **Pre-condition:** N/A 
 
 **Dependencies:** A registered email address or a unique username with a matching password
+
+## Test Case ID: TC3
+
+**Test Priority:** Moderate
+
+**Module Name:** Follow a Teacher
+
+**Test Title:** Following a Teacher account
+
+**Description:** A user, weather a student or a teacher, shall be able to follow another teacher account.
+
+**Test Designed By:** N.Şeyma Ertem
+
+**Test Design Date:** 20.04.2016 
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+**Pre-condition:** User must be logged in, the user shouldn’t be following the teacher account already.
+
+**Dependencies:** N/A
+
