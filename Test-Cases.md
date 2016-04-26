@@ -152,3 +152,30 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 2 | User clicks on the followed user's name | FollowingListURL | Names in the list shall be clickable | Name is not clicked and unfollow button is not visible. | FAIL | |
 3 | User clicks on the followed user's name | FollowingListURL | Names in the list shall be clickable | Unfollow button is appeared. | PASS | |
 4 | User clicks "Unfollow" button | FollowedUserID | If unfollow is successfull, Unfollow button is changed to "Follow button" | "Follow" button is visible, user is excluded from following list. | PASS | |
+
+## Test Case ID: TC7
+
+**Test Priority:** Moderate
+
+**Module Name:** View Profile 
+
+**Test Title:** View a Profile
+
+**Description:** A user shall be able to view a user's profile.
+
+**Test Designed By:** Sait Talha Nisanci
+
+**Test Design Date:** 26.04.2016 
+
+**Test Executed By:**  
+
+**Test Execution Date:** 
+
+**Pre-condition:** The person must be registered. 
+
+**Dependencies:** A registered & logged in user, a followed user
+
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+1 | User clicks "View Profile" button | Talha Nisanci | Talha Nisanci's profile is opened.  |  | | |
+
