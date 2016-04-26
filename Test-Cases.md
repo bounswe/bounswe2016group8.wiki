@@ -14,7 +14,7 @@
 
 **Test Executed By:**  
 
-**Test Execution Date: ** 
+**Test Execution Date:** 
 
 **Pre-condition:** N/A 
 
