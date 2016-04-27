@@ -50,6 +50,13 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 
 **Dependencies:** A registered email address or a unique username with a matching password
 
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+1 | Enter the username or the email address | username = seymaertem, email = seyma.ertem@gmail.com  | | | |
+2 | Enter the password | Seyma123456  | | | |
+3 | Click “Login” button | | If the user is registered before, and the password is matching with the username or the email address, then the homepage opens. |||
+
+
 ## Test Case ID: TC3
 
 **Test Priority:** Moderate
