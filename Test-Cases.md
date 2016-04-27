@@ -106,6 +106,11 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 
 **Dependencies:** N/A
 
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+1 | Type a query into the search bar. | “Software Engineering” | | | |
+2 | Click “Search” button | | Search page is loaded with the corresponding search results of the query. | | |
+
 ## Test Case ID: TC5
 
 **Test Priority:** Low
