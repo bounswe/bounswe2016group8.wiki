@@ -79,6 +79,11 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | N
 
 **Dependencies:** N/A
 
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Pass/Fail | Notes
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+1 | Go to profile page of the teacher account.  | | Profile page is loaded. | | |
+2 | Click “Follow” button | | The teacher account will be in following list of the user. The teacher will receive a “new follower” notification. | | |
+
 ## Test Case ID: TC4
 
 **Test Priority:** High
