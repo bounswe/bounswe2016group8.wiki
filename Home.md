@@ -22,7 +22,6 @@
   * [Ahmet Enes Semerci](Ahmet Enes Semerci)
   * [Alperen Yakut](Alperen)
   * [Barış Uçaktürk](Barış)
-  * [Kasım Bozdağ](Kasım)  
   * [Orbay Altuntoprak](Orbay Altuntoprak)
   * [Ozan Kepenek](Ozan)
   * [Sait Talha Nişancı](Sait Talha)
