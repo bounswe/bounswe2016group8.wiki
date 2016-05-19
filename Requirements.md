@@ -129,7 +129,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
       * **1.8.1.1** Users shall rate a topic once.
     * **1.8.2** If the users follow a topic, they shall be able to rate its teacher.
       * **1.8.2.1** Users shall rate a teacher once.
-    * **1.8.3** Users shall be able to change their previous rate on a topic or an teacher.
+    * **1.8.3** Users shall be able to change their previous rate on a topic or a teacher.
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
