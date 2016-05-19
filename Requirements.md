@@ -79,7 +79,7 @@ Since semantic tagging - possibly file system - will be used, a person may searc
          * **1.3.5.1.3** The teacher shall be able to add graphs, tables only in image format.
    * **1.4   Connection & Following**
      * **1.4.1** Users shall see the notifications on their profile pages. 
-     * **1.4.2** Teachers shall receive notifications whenever their topics are being followed. 
+     * **1.4.2** Teachers shall receive notifications whenever their topics are followed. 
      * **1.4.3** When the test results of a topic are announced, users shall receive notification, if they took the test.     
      * **1.4.4** Users shall be able to follow teachers.
        * **1.4.4.1** When a teacher opens a new topic, his/her followers shall receive notification.
